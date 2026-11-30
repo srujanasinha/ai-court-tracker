@@ -1,11 +1,31 @@
 [
   {
+    "id": "11142821",
+    "name": "JCDP-6 AI LLC, JCDP-6 QP LLC, VR Fund, L.P., and Neha Singh v. Infinite Reality, Inc.",
+    "court": "delsuperct",
+    "date_filed": "2026-11-30",
+    "docket_number": "N25C-06-034 KMM CCLD",
+    "url": "https://www.courtlistener.com/opinion/11142821/jcdp-6-ai-llc-jcdp-6-qp-llc-vr-fund-lp-and-neha-singh-v-infinite/",
+    "snippet": "",
+    "category": "AI"
+  },
+  {
     "id": "11072386",
     "name": "Nathan v. Trump",
     "court": "dcd",
     "date_filed": "2026-11-25",
     "docket_number": "Civil Action No. 2026-3377",
     "url": "https://www.courtlistener.com/opinion/11072386/nathan-v-trump/",
+    "snippet": "",
+    "category": "AI"
+  },
+  {
+    "id": "11134615",
+    "name": "In the Interest of A.T., a Child v. the State of Texas",
+    "court": "txctapp2",
+    "date_filed": "2026-11-25",
+    "docket_number": "02-26-00250-CV",
+    "url": "https://www.courtlistener.com/opinion/11134615/in-the-interest-of-at-a-child-v-the-state-of-texas/",
     "snippet": "",
     "category": "AI"
   },
@@ -200,16 +220,6 @@
     "category": "AI"
   },
   {
-    "id": "11066835",
-    "name": "NetChoice v. Fitch",
-    "court": "ca5",
-    "date_filed": "2026-11-19",
-    "docket_number": "25-60348",
-    "url": "https://www.courtlistener.com/opinion/11066835/netchoice-v-fitch/",
-    "snippet": "",
-    "category": "AI"
-  },
-  {
     "id": "11066894",
     "name": "American Alliance for Equal Rights v. State of Illinois",
     "court": "ca7",
@@ -218,26 +228,6 @@
     "url": "https://www.courtlistener.com/opinion/11066894/american-alliance-for-equal-rights-v-state-of-illinois/",
     "snippet": "",
     "category": "AI"
-  },
-  {
-    "id": "11067907",
-    "name": "In re P.S.",
-    "court": "utahctapp",
-    "date_filed": "2026-11-19",
-    "docket_number": "Case No. 20251502-CA",
-    "url": "https://www.courtlistener.com/opinion/11067907/in-re-ps/",
-    "snippet": "",
-    "category": "Crypto"
-  },
-  {
-    "id": "11065582",
-    "name": "Fairstead Capital Management LLC v. Blodgett",
-    "court": "delch",
-    "date_filed": "2026-11-18",
-    "docket_number": "C.A. No. 2022-0673-JTL",
-    "url": "https://www.courtlistener.com/opinion/11065582/fairstead-capital-management-llc-v-blodgett/",
-    "snippet": "",
-    "category": "Crypto"
   },
   {
     "id": "11064349",
@@ -340,16 +330,6 @@
     "category": "Crypto"
   },
   {
-    "id": "11062511",
-    "name": "Joseph Thompson and Thompson Custom Properties, LLC v. High Equity Investments, LLC",
-    "court": "txctapp3",
-    "date_filed": "2026-11-06",
-    "docket_number": "03-25-00086-CV",
-    "url": "https://www.courtlistener.com/opinion/11062511/joseph-thompson-and-thompson-custom-properties-llc-v-high-equity/",
-    "snippet": "",
-    "category": "Crypto"
-  },
-  {
     "id": "11054115",
     "name": "Wolcott Family Living Trust v. CASL, LLC",
     "court": "orctapp",
@@ -440,16 +420,6 @@
     "category": "AI"
   },
   {
-    "id": "11038364",
-    "name": "Max Glass v. RWA Company LLC",
-    "court": "delch",
-    "date_filed": "2026-10-19",
-    "docket_number": "C.A. No. 2026-0754-CCB",
-    "url": "https://www.courtlistener.com/opinion/11038364/max-glass-v-rwa-company-llc/",
-    "snippet": "",
-    "category": "Crypto"
-  },
-  {
     "id": "11038329",
     "name": "Avignone v. National Railroad Passenger Corporation",
     "court": "dcd",
@@ -478,26 +448,6 @@
     "url": "https://www.courtlistener.com/opinion/11031942/greenfield-one-iii-gmbh-co-kg-v-chris-chaney/",
     "snippet": "",
     "category": "Web3"
-  },
-  {
-    "id": "11024254",
-    "name": "Wyse v. Metro. Com. Bank",
-    "court": "ca2",
-    "date_filed": "2026-10-09",
-    "docket_number": "25-2106",
-    "url": "https://www.courtlistener.com/opinion/11024254/wyse-v-metro-com-bank/",
-    "snippet": "",
-    "category": "Crypto"
-  },
-  {
-    "id": "11048350",
-    "name": "Methodist Church v. Balt.-Wash. Conf. of United Meth. Church",
-    "court": "mdctspecapp",
-    "date_filed": "2026-10-05",
-    "docket_number": "1812/24",
-    "url": "https://www.courtlistener.com/opinion/11048350/methodist-church-v-balt-wash-conf-of-united-meth-church/",
-    "snippet": "",
-    "category": "Crypto"
   },
   {
     "id": "11046391",
@@ -548,16 +498,6 @@
     "url": "https://www.courtlistener.com/opinion/10980711/cannon-v-united-states/",
     "snippet": "",
     "category": "Web3"
-  },
-  {
-    "id": "10981358",
-    "name": "China Cornici Co. v. United States",
-    "court": "cit",
-    "date_filed": "2026-09-23",
-    "docket_number": "23-00216 23-00217",
-    "url": "https://www.courtlistener.com/opinion/10981358/china-cornici-co-v-united-states/",
-    "snippet": "",
-    "category": "Crypto"
   },
   {
     "id": "10978163",
@@ -650,6 +590,16 @@
     "category": "Web3"
   },
   {
+    "id": "11116074",
+    "name": "United States v. Bailey Belt",
+    "court": "ca8",
+    "date_filed": "2026-07-14",
+    "docket_number": "24-3265, No. 24-3296",
+    "url": "https://www.courtlistener.com/opinion/11116074/united-states-v-bailey-belt/",
+    "snippet": "",
+    "category": "AI"
+  },
+  {
     "id": "10925376",
     "name": "Estate of Lane Caviness v. Atlas Air, Inc.",
     "court": "ca11",
@@ -728,16 +678,6 @@
     "url": "https://www.courtlistener.com/opinion/10814875/terry-joyner-v-city-of-atlanta/",
     "snippet": "",
     "category": "Web3"
-  },
-  {
-    "id": "10813622",
-    "name": "Jigsaw Productions LLC v. U.S. Securities and Exchange Commission",
-    "court": "dcd",
-    "date_filed": "2026-03-23",
-    "docket_number": "Civil Action No. 2024-2358",
-    "url": "https://www.courtlistener.com/opinion/10813622/jigsaw-productions-llc-v-us-securities-and-exchange-commission/",
-    "snippet": "",
-    "category": "AI"
   },
   {
     "id": "10786021",
