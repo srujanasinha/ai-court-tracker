@@ -1,5 +1,55 @@
 [
   {
+    "id": "11200418",
+    "name": "Doe v. University of the Potomac",
+    "court": "dcd",
+    "date_filed": "2026-12-02",
+    "docket_number": "Civil Action No. 2026-3695",
+    "url": "https://www.courtlistener.com/opinion/11200418/doe-v-university-of-the-potomac/",
+    "snippet": "",
+    "category": "AI"
+  },
+  {
+    "id": "11196949",
+    "name": "Marc Antolin Vega v. State of Florida",
+    "court": "fladistctapp4",
+    "date_filed": "2026-12-02",
+    "docket_number": "4D2026-2397",
+    "url": "https://www.courtlistener.com/opinion/11196949/marc-antolin-vega-v-state-of-florida/",
+    "snippet": "",
+    "category": "AI"
+  },
+  {
+    "id": "11195692",
+    "name": "Amstar-Aspen 1, LLC v. Aspen Topco II Construction, LLC",
+    "court": "delsuperct",
+    "date_filed": "2026-12-02",
+    "docket_number": "N24C-09-104 PAW CCLD",
+    "url": "https://www.courtlistener.com/opinion/11195692/amstar-aspen-1-llc-v-aspen-topco-ii-construction-llc/",
+    "snippet": "",
+    "category": "AI"
+  },
+  {
+    "id": "11196499",
+    "name": "The Salvation Army and Chesterfield Services, Inc. v. Valdes",
+    "court": "fladistctapp",
+    "date_filed": "2026-12-02",
+    "docket_number": "1D2025-1474",
+    "url": "https://www.courtlistener.com/opinion/11196499/the-salvation-army-and-chesterfield-services-inc-v-valdes/",
+    "snippet": "",
+    "category": "Crypto"
+  },
+  {
+    "id": "11186318",
+    "name": "Popoca v. Paylocity Corporation",
+    "court": "illappct",
+    "date_filed": "2026-12-01",
+    "docket_number": "1-25-0973",
+    "url": "https://www.courtlistener.com/opinion/11186318/popoca-v-paylocity-corporation/",
+    "snippet": "",
+    "category": "AI"
+  },
+  {
     "id": "11183661",
     "name": "Bennett v. VXI Global Solutions",
     "court": "calctapp2d",
@@ -7,7 +57,27 @@
     "docket_number": "B346763M",
     "url": "https://www.courtlistener.com/opinion/11183661/bennett-v-vxi-global-solutions/",
     "snippet": "",
-    "category": "Web3"
+    "category": "AI"
+  },
+  {
+    "id": "11183632",
+    "name": "Hafez v. Rubio",
+    "court": "dcd",
+    "date_filed": "2026-12-01",
+    "docket_number": "Civil Action No. 2025-2538",
+    "url": "https://www.courtlistener.com/opinion/11183632/hafez-v-rubio/",
+    "snippet": "",
+    "category": "AI"
+  },
+  {
+    "id": "11182471",
+    "name": "Arkansas Attorney General Opinion No. 2026-083",
+    "court": "arkag",
+    "date_filed": "2026-12-01",
+    "docket_number": "2026-083",
+    "url": "https://www.courtlistener.com/opinion/11182471/arkansas-attorney-general-opinion-no-2026-083/",
+    "snippet": "",
+    "category": "AI"
   },
   {
     "id": "11185397",
@@ -20,6 +90,26 @@
     "category": "Crypto"
   },
   {
+    "id": "11142821",
+    "name": "JCDP-6 AI LLC, JCDP-6 QP LLC, VR Fund, L.P., and Neha Singh v. Infinite Reality, Inc.",
+    "court": "delsuperct",
+    "date_filed": "2026-11-30",
+    "docket_number": "N25C-06-034 KMM CCLD",
+    "url": "https://www.courtlistener.com/opinion/11142821/jcdp-6-ai-llc-jcdp-6-qp-llc-vr-fund-lp-and-neha-singh-v-infinite/",
+    "snippet": "",
+    "category": "AI"
+  },
+  {
+    "id": "11147339",
+    "name": "Shareholder Representative Services LLC, in its capacity as representative v. Extreme Reach, Inc. and GCM Digital Parent, Inc.",
+    "court": "delch",
+    "date_filed": "2026-11-30",
+    "docket_number": "2025-1439 KMM",
+    "url": "https://www.courtlistener.com/opinion/11147339/shareholder-representative-services-llc-in-its-capacity-as-representative/",
+    "snippet": "",
+    "category": "Crypto"
+  },
+  {
     "id": "11187179",
     "name": "United States v. Reed",
     "court": "ca5",
@@ -28,6 +118,56 @@
     "url": "https://www.courtlistener.com/opinion/11187179/united-states-v-reed/",
     "snippet": "",
     "category": "Crypto"
+  },
+  {
+    "id": "11072386",
+    "name": "Nathan v. Trump",
+    "court": "dcd",
+    "date_filed": "2026-11-25",
+    "docket_number": "Civil Action No. 2026-3377",
+    "url": "https://www.courtlistener.com/opinion/11072386/nathan-v-trump/",
+    "snippet": "",
+    "category": "AI"
+  },
+  {
+    "id": "11134615",
+    "name": "In the Interest of A.T., a Child v. the State of Texas",
+    "court": "txctapp2",
+    "date_filed": "2026-11-25",
+    "docket_number": "02-26-00250-CV",
+    "url": "https://www.courtlistener.com/opinion/11134615/in-the-interest-of-at-a-child-v-the-state-of-texas/",
+    "snippet": "",
+    "category": "AI"
+  },
+  {
+    "id": "11073312",
+    "name": "Chantilly Auto Body, Inc. v. Truist Bank",
+    "court": "ca4",
+    "date_filed": "2026-11-25",
+    "docket_number": "25-1380",
+    "url": "https://www.courtlistener.com/opinion/11073312/chantilly-auto-body-inc-v-truist-bank/",
+    "snippet": "",
+    "category": "AI"
+  },
+  {
+    "id": "11072256",
+    "name": "Zachary Howard Hartley v. State of Indiana",
+    "court": "indctapp",
+    "date_filed": "2026-11-25",
+    "docket_number": "26A-CR-00798",
+    "url": "https://www.courtlistener.com/opinion/11072256/zachary-howard-hartley-v-state-of-indiana/",
+    "snippet": "",
+    "category": "AI"
+  },
+  {
+    "id": "11072060",
+    "name": "Therrien v. Hearst Television, Inc.",
+    "court": "ca1",
+    "date_filed": "2026-11-25",
+    "docket_number": "25-1487",
+    "url": "https://www.courtlistener.com/opinion/11072060/therrien-v-hearst-television-inc/",
+    "snippet": "",
+    "category": "AI"
   },
   {
     "id": "11072220",
@@ -60,6 +200,56 @@
     "category": "Web3"
   },
   {
+    "id": "11073712",
+    "name": "Ruben Vargas v. the State of Texas",
+    "court": "txctapp9",
+    "date_filed": "2026-11-25",
+    "docket_number": "09-25-00171-CR",
+    "url": "https://www.courtlistener.com/opinion/11073712/ruben-vargas-v-the-state-of-texas/",
+    "snippet": "",
+    "category": "Crypto"
+  },
+  {
+    "id": "11072054",
+    "name": "Ginevan v. Commonwealth",
+    "court": "va",
+    "date_filed": "2026-11-25",
+    "docket_number": "250051",
+    "url": "https://www.courtlistener.com/opinion/11072054/ginevan-v-commonwealth/",
+    "snippet": "",
+    "category": "Crypto"
+  },
+  {
+    "id": "11072102",
+    "name": "People v. Davis",
+    "court": "ny",
+    "date_filed": "2026-11-24",
+    "docket_number": "87",
+    "url": "https://www.courtlistener.com/opinion/11072102/people-v-davis/",
+    "snippet": "",
+    "category": "AI"
+  },
+  {
+    "id": "11070430",
+    "name": "Kevin Moran, C/O Sea Point Condominium Association, Inc. v. New Jersey Department of Environmental Protection",
+    "court": "nj",
+    "date_filed": "2026-11-24",
+    "docket_number": "A-25-25",
+    "url": "https://www.courtlistener.com/opinion/11070430/kevin-moran-co-sea-point-condominium-association-inc-v-new-jersey/",
+    "snippet": "",
+    "category": "AI"
+  },
+  {
+    "id": "11072130",
+    "name": "Application of the Pen-Trap Statute and the Wiretap Act to Unmanned Aircraft System Detection Technologies",
+    "court": "olc",
+    "date_filed": "2026-11-24",
+    "docket_number": "",
+    "url": "https://www.courtlistener.com/opinion/11072130/application-of-the-pen-trap-statute-and-the-wiretap-act-to-unmanned/",
+    "snippet": "",
+    "category": "AI"
+  },
+  {
     "id": "11071039",
     "name": "United States v. Approximately 942,462.845 Usdt",
     "court": "dcd",
@@ -78,6 +268,16 @@
     "url": "https://www.courtlistener.com/opinion/11071268/everloving-home-health-inc-v-amirian/",
     "snippet": "",
     "category": "Web3"
+  },
+  {
+    "id": "11067771",
+    "name": "Lingle v. Subaru of Wichita",
+    "court": "kanctapp",
+    "date_filed": "2026-11-20",
+    "docket_number": "129581",
+    "url": "https://www.courtlistener.com/opinion/11067771/lingle-v-subaru-of-wichita/",
+    "snippet": "",
+    "category": "AI"
   },
   {
     "id": "11067907",
@@ -100,14 +300,14 @@
     "category": "Crypto"
   },
   {
-    "id": "11061323",
-    "name": "Bennett v. VXI Global Solutions",
-    "court": "calctapp",
-    "date_filed": "2026-11-13",
-    "docket_number": "B346763",
-    "url": "https://www.courtlistener.com/opinion/11061323/bennett-v-vxi-global-solutions/",
+    "id": "11065407",
+    "name": "Beat-Ldi Jv LLC v. United States",
+    "court": "uscfc",
+    "date_filed": "2026-11-16",
+    "docket_number": "25-82",
+    "url": "https://www.courtlistener.com/opinion/11065407/beat-ldi-jv-llc-v-united-states/",
     "snippet": "",
-    "category": "Web3"
+    "category": "Crypto"
   },
   {
     "id": "11065543",
@@ -170,6 +370,26 @@
     "category": "Crypto"
   },
   {
+    "id": "11050327",
+    "name": "In The Matter of $11,500 Seized from Bitcoin Depot Operating, LLC",
+    "court": "iowa",
+    "date_filed": "2026-10-30",
+    "docket_number": "25-1639",
+    "url": "https://www.courtlistener.com/opinion/11050327/in-the-matter-of-11500-seized-from-bitcoin-depot-operating-llc/",
+    "snippet": "",
+    "category": "Crypto"
+  },
+  {
+    "id": "11048928",
+    "name": "Conyngham Township v. PUC, Aplt.",
+    "court": "pa",
+    "date_filed": "2026-10-29",
+    "docket_number": "34 MAP 2025",
+    "url": "https://www.courtlistener.com/opinion/11048928/conyngham-township-v-puc-aplt/",
+    "snippet": "",
+    "category": "AI"
+  },
+  {
     "id": "11049397",
     "name": "Uber Technologies, Inc. v. City of Seattle",
     "court": "ca9",
@@ -190,6 +410,16 @@
     "category": "Web3"
   },
   {
+    "id": "11045730",
+    "name": "Johnny Tyson II v. Warren Inn Haltom City Ltd. D/B/A Acacia Apartments",
+    "court": "txctapp2",
+    "date_filed": "2026-10-22",
+    "docket_number": "02-25-00679-CV",
+    "url": "https://www.courtlistener.com/opinion/11045730/johnny-tyson-ii-v-warren-inn-haltom-city-ltd-dba-acacia-apartments/",
+    "snippet": "",
+    "category": "AI"
+  },
+  {
     "id": "11038364",
     "name": "Max Glass v. RWA Company LLC",
     "court": "delch",
@@ -198,6 +428,16 @@
     "url": "https://www.courtlistener.com/opinion/11038364/max-glass-v-rwa-company-llc/",
     "snippet": "",
     "category": "Crypto"
+  },
+  {
+    "id": "11024168",
+    "name": "State of Iowa v. Max Amyda",
+    "court": "iowa",
+    "date_filed": "2026-10-09",
+    "docket_number": "24-1563",
+    "url": "https://www.courtlistener.com/opinion/11024168/state-of-iowa-v-max-amyda/",
+    "snippet": "",
+    "category": "AI"
   },
   {
     "id": "11031942",
@@ -230,6 +470,56 @@
     "category": "Crypto"
   },
   {
+    "id": "11046391",
+    "name": "State of Minnesota v. Tremaine Michael Bucholz",
+    "court": "minn",
+    "date_filed": "2026-09-30",
+    "docket_number": "A250518",
+    "url": "https://www.courtlistener.com/opinion/11046391/state-of-minnesota-v-tremaine-michael-bucholz/",
+    "snippet": "",
+    "category": "AI"
+  },
+  {
+    "id": "11007972",
+    "name": "Seneca Global Services, LLC v. United States",
+    "court": "uscfc",
+    "date_filed": "2026-09-30",
+    "docket_number": "25-195",
+    "url": "https://www.courtlistener.com/opinion/11007972/seneca-global-services-llc-v-united-states/",
+    "snippet": "",
+    "category": "AI"
+  },
+  {
+    "id": "10984956",
+    "name": "Mohammadi v. Tong",
+    "court": "connappct",
+    "date_filed": "2026-09-29",
+    "docket_number": "AC47598",
+    "url": "https://www.courtlistener.com/opinion/10984956/mohammadi-v-tong/",
+    "snippet": "",
+    "category": "AI"
+  },
+  {
+    "id": "11010465",
+    "name": "Ex Parte Bradley Thomas v. the State of Texas",
+    "court": "txctapp2",
+    "date_filed": "2026-09-24",
+    "docket_number": "02-26-00039-CR",
+    "url": "https://www.courtlistener.com/opinion/11010465/ex-parte-bradley-thomas-v-the-state-of-texas/",
+    "snippet": "",
+    "category": "AI"
+  },
+  {
+    "id": "10980711",
+    "name": "Cannon v. United States",
+    "court": "ca9",
+    "date_filed": "2026-09-23",
+    "docket_number": "24-1317",
+    "url": "https://www.courtlistener.com/opinion/10980711/cannon-v-united-states/",
+    "snippet": "",
+    "category": "Web3"
+  },
+  {
     "id": "10981358",
     "name": "China Cornici Co. v. United States",
     "court": "cit",
@@ -238,6 +528,36 @@
     "url": "https://www.courtlistener.com/opinion/10981358/china-cornici-co-v-united-states/",
     "snippet": "",
     "category": "Crypto"
+  },
+  {
+    "id": "10978163",
+    "name": "CreateAI Holdings, Inc. F/K/A TuSimple Holdings, Inc. v. Bot Auto TX Inc.",
+    "court": "txctapp15",
+    "date_filed": "2026-09-15",
+    "docket_number": "15-25-00001-CV",
+    "url": "https://www.courtlistener.com/opinion/10978163/createai-holdings-inc-fka-tusimple-holdings-inc-v-bot-auto-tx-inc/",
+    "snippet": "",
+    "category": "AI"
+  },
+  {
+    "id": "10970821",
+    "name": "Southland Homes, etc. v. Lam",
+    "court": "calctapp",
+    "date_filed": "2026-09-10",
+    "docket_number": "JAD26-04",
+    "url": "https://www.courtlistener.com/opinion/10970821/southland-homes-etc-v-lam/",
+    "snippet": "",
+    "category": "AI"
+  },
+  {
+    "id": "10965874",
+    "name": "Douglas v. Deutsche Bank National Trust Co., Published Order",
+    "court": "dc",
+    "date_filed": "2026-09-03",
+    "docket_number": "24-CV-1099",
+    "url": "https://www.courtlistener.com/opinion/10965874/douglas-v-deutsche-bank-national-trust-co-published-order/",
+    "snippet": "",
+    "category": "AI"
   },
   {
     "id": "10966090",
@@ -260,6 +580,26 @@
     "category": "Web3"
   },
   {
+    "id": "10957699",
+    "name": "United States v. Steven Anderegg",
+    "court": "ca7",
+    "date_filed": "2026-08-25",
+    "docket_number": "25-1354",
+    "url": "https://www.courtlistener.com/opinion/10957699/united-states-v-steven-anderegg/",
+    "snippet": "",
+    "category": "AI"
+  },
+  {
+    "id": "10957698",
+    "name": "United States v. Steven Anderegg",
+    "court": "ca7",
+    "date_filed": "2026-08-25",
+    "docket_number": "25-1354",
+    "url": "https://www.courtlistener.com/opinion/10957698/united-states-v-steven-anderegg/",
+    "snippet": "",
+    "category": "AI"
+  },
+  {
     "id": "10948765",
     "name": "Perimetral Oriental De Bogota, S.A.S. v. Agencia Nacional De Infraestructura",
     "court": "dcd",
@@ -280,6 +620,16 @@
     "category": "Web3"
   },
   {
+    "id": "11116074",
+    "name": "United States v. Bailey Belt",
+    "court": "ca8",
+    "date_filed": "2026-07-14",
+    "docket_number": "24-3265, No. 24-3296",
+    "url": "https://www.courtlistener.com/opinion/11116074/united-states-v-bailey-belt/",
+    "snippet": "",
+    "category": "AI"
+  },
+  {
     "id": "10925376",
     "name": "Estate of Lane Caviness v. Atlas Air, Inc.",
     "court": "ca11",
@@ -288,6 +638,16 @@
     "url": "https://www.courtlistener.com/opinion/10925376/estate-of-lane-caviness-v-atlas-air-inc/",
     "snippet": "",
     "category": "AI"
+  },
+  {
+    "id": "10881694",
+    "name": "Cannon v. United States",
+    "court": "ca9",
+    "date_filed": "2026-06-29",
+    "docket_number": "24-1317",
+    "url": "https://www.courtlistener.com/opinion/10881694/cannon-v-united-states/",
+    "snippet": "",
+    "category": "Web3"
   },
   {
     "id": "10877276",
@@ -338,6 +698,16 @@
     "url": "https://www.courtlistener.com/opinion/11000870/as-v-ab/",
     "snippet": "",
     "category": "Crypto"
+  },
+  {
+    "id": "10814875",
+    "name": "Terry Joyner v. City of Atlanta",
+    "court": "ca11",
+    "date_filed": "2026-03-25",
+    "docket_number": "22-13728",
+    "url": "https://www.courtlistener.com/opinion/10814875/terry-joyner-v-city-of-atlanta/",
+    "snippet": "",
+    "category": "Web3"
   },
   {
     "id": "10786021",
