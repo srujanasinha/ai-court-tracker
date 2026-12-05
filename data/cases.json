@@ -10,6 +10,26 @@
     "category": "AI"
   },
   {
+    "id": "11238141",
+    "name": "In Re: OpenAI, Inc. Copyright Lit.",
+    "court": "ca2",
+    "date_filed": "2026-12-04",
+    "docket_number": "25-1756",
+    "url": "https://www.courtlistener.com/opinion/11238141/in-re-openai-inc-copyright-lit/",
+    "snippet": "",
+    "category": "AI"
+  },
+  {
+    "id": "11238567",
+    "name": "Paternity: Brent Gregory v. Tatsiana Gregory",
+    "court": "indctapp",
+    "date_filed": "2026-12-04",
+    "docket_number": "26A-JP-01588",
+    "url": "https://www.courtlistener.com/opinion/11238567/paternity-brent-gregory-v-tatsiana-gregory/",
+    "snippet": "",
+    "category": "AI"
+  },
+  {
     "id": "11236993",
     "name": "In Re Claim Tech Solutions",
     "court": "tex",
@@ -40,24 +60,44 @@
     "category": "AI"
   },
   {
-    "id": "11200418",
-    "name": "Doe v. University of the Potomac",
+    "id": "11238997",
+    "name": "Beatty v. Trump",
     "court": "dcd",
-    "date_filed": "2026-12-02",
-    "docket_number": "Civil Action No. 2026-3695",
-    "url": "https://www.courtlistener.com/opinion/11200418/doe-v-university-of-the-potomac/",
+    "date_filed": "2026-12-04",
+    "docket_number": "Civil Action No. 2025-4480",
+    "url": "https://www.courtlistener.com/opinion/11238997/beatty-v-trump/",
     "snippet": "",
-    "category": "AI"
+    "category": "Crypto"
   },
   {
-    "id": "11196949",
-    "name": "Marc Antolin Vega v. State of Florida",
-    "court": "fladistctapp4",
-    "date_filed": "2026-12-02",
-    "docket_number": "4D2026-2397",
-    "url": "https://www.courtlistener.com/opinion/11196949/marc-antolin-vega-v-state-of-florida/",
+    "id": "11216034",
+    "name": "Opensky Industries, LLC v. Vlsi Technology LLC",
+    "court": "cafc",
+    "date_filed": "2026-12-03",
+    "docket_number": "23-2159",
+    "url": "https://www.courtlistener.com/opinion/11216034/opensky-industries-llc-v-vlsi-technology-llc/",
     "snippet": "",
-    "category": "AI"
+    "category": "Crypto"
+  },
+  {
+    "id": "11195692",
+    "name": "Amstar-Aspen 1, LLC v. Aspen Topco II Construction, LLC",
+    "court": "delsuperct",
+    "date_filed": "2026-12-02",
+    "docket_number": "N24C-09-104 PAW CCLD",
+    "url": "https://www.courtlistener.com/opinion/11195692/amstar-aspen-1-llc-v-aspen-topco-ii-construction-llc/",
+    "snippet": "",
+    "category": "Web3"
+  },
+  {
+    "id": "11196499",
+    "name": "The Salvation Army and Chesterfield Services, Inc. v. Valdes",
+    "court": "fladistctapp",
+    "date_filed": "2026-12-02",
+    "docket_number": "1D2025-1474",
+    "url": "https://www.courtlistener.com/opinion/11196499/the-salvation-army-and-chesterfield-services-inc-v-valdes/",
+    "snippet": "",
+    "category": "Crypto"
   },
   {
     "id": "11186318",
@@ -106,6 +146,16 @@
     "date_filed": "2026-12-01",
     "docket_number": "25-1610",
     "url": "https://www.courtlistener.com/opinion/11185397/united-states-v-joseph/",
+    "snippet": "",
+    "category": "Crypto"
+  },
+  {
+    "id": "11147339",
+    "name": "Shareholder Representative Services LLC, in its capacity as representative v. Extreme Reach, Inc. and GCM Digital Parent, Inc.",
+    "court": "delch",
+    "date_filed": "2026-11-30",
+    "docket_number": "2025-1439 KMM",
+    "url": "https://www.courtlistener.com/opinion/11147339/shareholder-representative-services-llc-in-its-capacity-as-representative/",
     "snippet": "",
     "category": "Crypto"
   },
@@ -170,6 +220,46 @@
     "category": "Web3"
   },
   {
+    "id": "11072344",
+    "name": "Intelycare, Inc. v. DMD Mgt., Inc.",
+    "court": "ohioctapp",
+    "date_filed": "2026-11-25",
+    "docket_number": "116166",
+    "url": "https://www.courtlistener.com/opinion/11072344/intelycare-inc-v-dmd-mgt-inc/",
+    "snippet": "",
+    "category": "Web3"
+  },
+  {
+    "id": "11072343",
+    "name": "Pantages v. Becker",
+    "court": "ohioctapp",
+    "date_filed": "2026-11-25",
+    "docket_number": "116027",
+    "url": "https://www.courtlistener.com/opinion/11072343/pantages-v-becker/",
+    "snippet": "",
+    "category": "Web3"
+  },
+  {
+    "id": "11073712",
+    "name": "Ruben Vargas v. the State of Texas",
+    "court": "txctapp9",
+    "date_filed": "2026-11-25",
+    "docket_number": "09-25-00171-CR",
+    "url": "https://www.courtlistener.com/opinion/11073712/ruben-vargas-v-the-state-of-texas/",
+    "snippet": "",
+    "category": "Crypto"
+  },
+  {
+    "id": "11072054",
+    "name": "Ginevan v. Commonwealth",
+    "court": "va",
+    "date_filed": "2026-11-25",
+    "docket_number": "250051",
+    "url": "https://www.courtlistener.com/opinion/11072054/ginevan-v-commonwealth/",
+    "snippet": "",
+    "category": "Crypto"
+  },
+  {
     "id": "11072102",
     "name": "People v. Davis",
     "court": "ny",
@@ -196,6 +286,16 @@
     "date_filed": "2026-11-24",
     "docket_number": "Civil Action No. 2025-0173",
     "url": "https://www.courtlistener.com/opinion/11071039/united-states-v-approximately-942462845-usdt/",
+    "snippet": "",
+    "category": "Web3"
+  },
+  {
+    "id": "11071268",
+    "name": "Everloving Home Health, Inc. v. Amirian",
+    "court": "calctapp2d",
+    "date_filed": "2026-11-24",
+    "docket_number": "B349733",
+    "url": "https://www.courtlistener.com/opinion/11071268/everloving-home-health-inc-v-amirian/",
     "snippet": "",
     "category": "Web3"
   },
@@ -230,12 +330,12 @@
     "category": "Crypto"
   },
   {
-    "id": "11061043",
-    "name": "Jackson v. Ventavia Research Group",
-    "court": "ca5",
-    "date_filed": "2026-11-13",
-    "docket_number": "24-40564",
-    "url": "https://www.courtlistener.com/opinion/11061043/jackson-v-ventavia-research-group/",
+    "id": "11065407",
+    "name": "Beat-Ldi Jv LLC v. United States",
+    "court": "uscfc",
+    "date_filed": "2026-11-16",
+    "docket_number": "25-82",
+    "url": "https://www.courtlistener.com/opinion/11065407/beat-ldi-jv-llc-v-united-states/",
     "snippet": "",
     "category": "Crypto"
   },
@@ -250,6 +350,16 @@
     "category": "Crypto"
   },
   {
+    "id": "11061043",
+    "name": "Jackson v. Ventavia Research Group",
+    "court": "ca5",
+    "date_filed": "2026-11-13",
+    "docket_number": "24-40564",
+    "url": "https://www.courtlistener.com/opinion/11061043/jackson-v-ventavia-research-group/",
+    "snippet": "",
+    "category": "Crypto"
+  },
+  {
     "id": "11060400",
     "name": "Minnie Sarwal v. Nephrosant, Inc.",
     "court": "delch",
@@ -258,6 +368,16 @@
     "url": "https://www.courtlistener.com/opinion/11060400/minnie-sarwal-v-nephrosant-inc/",
     "snippet": "",
     "category": "AI"
+  },
+  {
+    "id": "11054115",
+    "name": "Wolcott Family Living Trust v. CASL, LLC",
+    "court": "orctapp",
+    "date_filed": "2026-11-04",
+    "docket_number": "A183856",
+    "url": "https://www.courtlistener.com/opinion/11054115/wolcott-family-living-trust-v-casl-llc/",
+    "snippet": "",
+    "category": "Crypto"
   },
   {
     "id": "11057898",
@@ -276,6 +396,16 @@
     "date_filed": "2026-11-02",
     "docket_number": "Civil Action No. 2021-0305",
     "url": "https://www.courtlistener.com/opinion/11052180/united-states-v-all-petroleum-product-cargo-aboard-the-achilleas-with/",
+    "snippet": "",
+    "category": "Crypto"
+  },
+  {
+    "id": "11050327",
+    "name": "In The Matter of $11,500 Seized from Bitcoin Depot Operating, LLC",
+    "court": "iowa",
+    "date_filed": "2026-10-30",
+    "docket_number": "25-1639",
+    "url": "https://www.courtlistener.com/opinion/11050327/in-the-matter-of-11500-seized-from-bitcoin-depot-operating-llc/",
     "snippet": "",
     "category": "Crypto"
   },
@@ -358,6 +488,16 @@
     "url": "https://www.courtlistener.com/opinion/11031942/greenfield-one-iii-gmbh-co-kg-v-chris-chaney/",
     "snippet": "",
     "category": "Web3"
+  },
+  {
+    "id": "11024254",
+    "name": "Wyse v. Metro. Com. Bank",
+    "court": "ca2",
+    "date_filed": "2026-10-09",
+    "docket_number": "25-2106",
+    "url": "https://www.courtlistener.com/opinion/11024254/wyse-v-metro-com-bank/",
+    "snippet": "",
+    "category": "Crypto"
   },
   {
     "id": "11048350",
@@ -446,16 +586,6 @@
     "date_filed": "2026-09-10",
     "docket_number": "JAD26-04",
     "url": "https://www.courtlistener.com/opinion/10970821/southland-homes-etc-v-lam/",
-    "snippet": "",
-    "category": "AI"
-  },
-  {
-    "id": "10965874",
-    "name": "Douglas v. Deutsche Bank National Trust Co., Published Order",
-    "court": "dc",
-    "date_filed": "2026-09-03",
-    "docket_number": "24-CV-1099",
-    "url": "https://www.courtlistener.com/opinion/10965874/douglas-v-deutsche-bank-national-trust-co-published-order/",
     "snippet": "",
     "category": "AI"
   },
