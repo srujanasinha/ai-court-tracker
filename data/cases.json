@@ -10,22 +10,22 @@
     "category": "AI"
   },
   {
-    "id": "11238141",
-    "name": "In Re: OpenAI, Inc. Copyright Lit.",
-    "court": "ca2",
-    "date_filed": "2026-12-04",
-    "docket_number": "25-1756",
-    "url": "https://www.courtlistener.com/opinion/11238141/in-re-openai-inc-copyright-lit/",
-    "snippet": "",
-    "category": "AI"
-  },
-  {
     "id": "11238567",
     "name": "Paternity: Brent Gregory v. Tatsiana Gregory",
     "court": "indctapp",
     "date_filed": "2026-12-04",
     "docket_number": "26A-JP-01588",
     "url": "https://www.courtlistener.com/opinion/11238567/paternity-brent-gregory-v-tatsiana-gregory/",
+    "snippet": "",
+    "category": "AI"
+  },
+  {
+    "id": "11238141",
+    "name": "In Re: OpenAI, Inc. Copyright Lit.",
+    "court": "ca2",
+    "date_filed": "2026-12-04",
+    "docket_number": "25-1756",
+    "url": "https://www.courtlistener.com/opinion/11238141/in-re-openai-inc-copyright-lit/",
     "snippet": "",
     "category": "AI"
   },
@@ -70,16 +70,6 @@
     "category": "Crypto"
   },
   {
-    "id": "11216034",
-    "name": "Opensky Industries, LLC v. Vlsi Technology LLC",
-    "court": "cafc",
-    "date_filed": "2026-12-03",
-    "docket_number": "23-2159",
-    "url": "https://www.courtlistener.com/opinion/11216034/opensky-industries-llc-v-vlsi-technology-llc/",
-    "snippet": "",
-    "category": "Crypto"
-  },
-  {
     "id": "11195692",
     "name": "Amstar-Aspen 1, LLC v. Aspen Topco II Construction, LLC",
     "court": "delsuperct",
@@ -88,16 +78,6 @@
     "url": "https://www.courtlistener.com/opinion/11195692/amstar-aspen-1-llc-v-aspen-topco-ii-construction-llc/",
     "snippet": "",
     "category": "Web3"
-  },
-  {
-    "id": "11196499",
-    "name": "The Salvation Army and Chesterfield Services, Inc. v. Valdes",
-    "court": "fladistctapp",
-    "date_filed": "2026-12-02",
-    "docket_number": "1D2025-1474",
-    "url": "https://www.courtlistener.com/opinion/11196499/the-salvation-army-and-chesterfield-services-inc-v-valdes/",
-    "snippet": "",
-    "category": "Crypto"
   },
   {
     "id": "11186318",
@@ -250,16 +230,6 @@
     "category": "Crypto"
   },
   {
-    "id": "11072054",
-    "name": "Ginevan v. Commonwealth",
-    "court": "va",
-    "date_filed": "2026-11-25",
-    "docket_number": "250051",
-    "url": "https://www.courtlistener.com/opinion/11072054/ginevan-v-commonwealth/",
-    "snippet": "",
-    "category": "Crypto"
-  },
-  {
     "id": "11072102",
     "name": "People v. Davis",
     "court": "ny",
@@ -298,16 +268,6 @@
     "url": "https://www.courtlistener.com/opinion/11071268/everloving-home-health-inc-v-amirian/",
     "snippet": "",
     "category": "Web3"
-  },
-  {
-    "id": "11067771",
-    "name": "Lingle v. Subaru of Wichita",
-    "court": "kanctapp",
-    "date_filed": "2026-11-20",
-    "docket_number": "129581",
-    "url": "https://www.courtlistener.com/opinion/11067771/lingle-v-subaru-of-wichita/",
-    "snippet": "",
-    "category": "AI"
   },
   {
     "id": "11067907",
@@ -450,16 +410,6 @@
     "category": "Web3"
   },
   {
-    "id": "11045730",
-    "name": "Johnny Tyson II v. Warren Inn Haltom City Ltd. D/B/A Acacia Apartments",
-    "court": "txctapp2",
-    "date_filed": "2026-10-22",
-    "docket_number": "02-25-00679-CV",
-    "url": "https://www.courtlistener.com/opinion/11045730/johnny-tyson-ii-v-warren-inn-haltom-city-ltd-dba-acacia-apartments/",
-    "snippet": "",
-    "category": "AI"
-  },
-  {
     "id": "11038364",
     "name": "Max Glass v. RWA Company LLC",
     "court": "delch",
@@ -540,16 +490,6 @@
     "category": "AI"
   },
   {
-    "id": "11010465",
-    "name": "Ex Parte Bradley Thomas v. the State of Texas",
-    "court": "txctapp2",
-    "date_filed": "2026-09-24",
-    "docket_number": "02-26-00039-CR",
-    "url": "https://www.courtlistener.com/opinion/11010465/ex-parte-bradley-thomas-v-the-state-of-texas/",
-    "snippet": "",
-    "category": "AI"
-  },
-  {
     "id": "10980711",
     "name": "Cannon v. United States",
     "court": "ca9",
@@ -576,16 +516,6 @@
     "date_filed": "2026-09-15",
     "docket_number": "15-25-00001-CV",
     "url": "https://www.courtlistener.com/opinion/10978163/createai-holdings-inc-fka-tusimple-holdings-inc-v-bot-auto-tx-inc/",
-    "snippet": "",
-    "category": "AI"
-  },
-  {
-    "id": "10970821",
-    "name": "Southland Homes, etc. v. Lam",
-    "court": "calctapp",
-    "date_filed": "2026-09-10",
-    "docket_number": "JAD26-04",
-    "url": "https://www.courtlistener.com/opinion/10970821/southland-homes-etc-v-lam/",
     "snippet": "",
     "category": "AI"
   },
