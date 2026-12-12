@@ -30,6 +30,16 @@
     "category": "AI"
   },
   {
+    "id": "11433023",
+    "name": "In re T.R.D.",
+    "court": "utahctapp",
+    "date_filed": "2026-12-10",
+    "docket_number": "Case No. 20251087-CA",
+    "url": "https://www.courtlistener.com/opinion/11433023/in-re-trd/",
+    "snippet": "",
+    "category": "Crypto"
+  },
+  {
     "id": "11425894",
     "name": "State of Washington v. Trump",
     "court": "ca9",
@@ -106,6 +116,26 @@
     "date_filed": "2026-12-09",
     "docket_number": "",
     "url": "https://www.courtlistener.com/opinion/11423513/linda-and-bobby-bridges-co-trustees-of-the-bridges-family-revocable-trust/",
+    "snippet": "",
+    "category": "Crypto"
+  },
+  {
+    "id": "11430842",
+    "name": "IN RE VICTORIA W.",
+    "court": "tennctapp",
+    "date_filed": "2026-12-09",
+    "docket_number": "E2025-00769-COA-R3-PT",
+    "url": "https://www.courtlistener.com/opinion/11430842/in-re-victoria-w/",
+    "snippet": "",
+    "category": "Crypto"
+  },
+  {
+    "id": "11425679",
+    "name": "Skywave Networks, LLC v. William DiSomma",
+    "court": "ca7",
+    "date_filed": "2026-12-09",
+    "docket_number": "26-1015",
+    "url": "https://www.courtlistener.com/opinion/11425679/skywave-networks-llc-v-william-disomma/",
     "snippet": "",
     "category": "Crypto"
   },
@@ -208,6 +238,16 @@
     "url": "https://www.courtlistener.com/opinion/11238141/in-re-openai-inc-copyright-lit/",
     "snippet": "",
     "category": "AI"
+  },
+  {
+    "id": "11238997",
+    "name": "Beatty v. Trump",
+    "court": "dcd",
+    "date_filed": "2026-12-04",
+    "docket_number": "Civil Action No. 2025-4480",
+    "url": "https://www.courtlistener.com/opinion/11238997/beatty-v-trump/",
+    "snippet": "",
+    "category": "Crypto"
   },
   {
     "id": "11216034",
