@@ -1,5 +1,55 @@
 [
   {
+    "id": "11436542",
+    "name": "State of Iowa v. Jailyn Vontrell Kelly",
+    "court": "iowactapp",
+    "date_filed": "2026-12-16",
+    "docket_number": "25-0866",
+    "url": "https://www.courtlistener.com/opinion/11436542/state-of-iowa-v-jailyn-vontrell-kelly/",
+    "snippet": "",
+    "category": "AI"
+  },
+  {
+    "id": "11436254",
+    "name": "Halna du Fretay v. Finley",
+    "court": "ncctapp",
+    "date_filed": "2026-12-16",
+    "docket_number": "26-86",
+    "url": "https://www.courtlistener.com/opinion/11436254/halna-du-fretay-v-finley/",
+    "snippet": "",
+    "category": "AI"
+  },
+  {
+    "id": "11436562",
+    "name": "Jasmine Montejo, as of The Estate of Joshua Pierce v. State of Iowa, Jacob Wenzel and Alex Ehlers",
+    "court": "iowactapp",
+    "date_filed": "2026-12-16",
+    "docket_number": "25-1976",
+    "url": "https://www.courtlistener.com/opinion/11436562/jasmine-montejo-as-of-the-estate-of-joshua-pierce-v-state-of-iowa-jacob/",
+    "snippet": "",
+    "category": "AI"
+  },
+  {
+    "id": "11436350",
+    "name": "Veronica Villapando v. Mia Aesthetics Clinic, LLC",
+    "court": "fladistctapp",
+    "date_filed": "2026-12-16",
+    "docket_number": "3D2025-2152",
+    "url": "https://www.courtlistener.com/opinion/11436350/veronica-villapando-v-mia-aesthetics-clinic-llc/",
+    "snippet": "",
+    "category": "AI"
+  },
+  {
+    "id": "11436470",
+    "name": "Michael Francis Hronis v. State of Florida",
+    "court": "fladistctapp",
+    "date_filed": "2026-12-16",
+    "docket_number": "4D2026-1712",
+    "url": "https://www.courtlistener.com/opinion/11436470/michael-francis-hronis-v-state-of-florida/",
+    "snippet": "",
+    "category": "Crypto"
+  },
+  {
     "id": "11435559",
     "name": "State v. Mitchell",
     "court": "ohioctapp",
@@ -100,16 +150,6 @@
     "category": "AI"
   },
   {
-    "id": "11431876",
-    "name": "Ticket Policy Forum, Inc. v. District of Columbia",
-    "court": "dcd",
-    "date_filed": "2026-12-10",
-    "docket_number": "Civil Action No. 2026-3577",
-    "url": "https://www.courtlistener.com/opinion/11431876/ticket-policy-forum-inc-v-district-of-columbia/",
-    "snippet": "",
-    "category": "AI"
-  },
-  {
     "id": "11431461",
     "name": "In Re: Certification of Need for Additional Judges",
     "court": "fla",
@@ -146,26 +186,6 @@
     "date_filed": "2026-12-09",
     "docket_number": "C.A. No. 2025-0729-LM",
     "url": "https://www.courtlistener.com/opinion/11426046/yingchun-xue-v-lcp-cptii-llc/",
-    "snippet": "",
-    "category": "AI"
-  },
-  {
-    "id": "11423536",
-    "name": "Lenitamae Laverne Smith v. Lily Berger Pettyjohn",
-    "court": "fladistctapp",
-    "date_filed": "2026-12-09",
-    "docket_number": "3D2026-1436",
-    "url": "https://www.courtlistener.com/opinion/11423536/lenitamae-laverne-smith-v-lily-berger-pettyjohn/",
-    "snippet": "",
-    "category": "AI"
-  },
-  {
-    "id": "11426093",
-    "name": "ARxIUM Inc. v. Parata Systems, LLC",
-    "court": "delch",
-    "date_filed": "2026-12-09",
-    "docket_number": "C.A. No. 2023-0012-DG",
-    "url": "https://www.courtlistener.com/opinion/11426093/arxium-inc-v-parata-systems-llc/",
     "snippet": "",
     "category": "AI"
   },
@@ -208,16 +228,6 @@
     "url": "https://www.courtlistener.com/opinion/11425679/skywave-networks-llc-v-william-disomma/",
     "snippet": "",
     "category": "Crypto"
-  },
-  {
-    "id": "11422909",
-    "name": "Amber Christine Croff v. Dustin Corey Croff",
-    "court": "michctapp",
-    "date_filed": "2026-12-08",
-    "docket_number": "378128",
-    "url": "https://www.courtlistener.com/opinion/11422909/amber-christine-croff-v-dustin-corey-croff/",
-    "snippet": "",
-    "category": "AI"
   },
   {
     "id": "11402155",
@@ -276,16 +286,6 @@
     "date_filed": "2026-12-04",
     "docket_number": "Civil Action No. 2025-4480",
     "url": "https://www.courtlistener.com/opinion/11238997/beatty-v-trump/",
-    "snippet": "",
-    "category": "Crypto"
-  },
-  {
-    "id": "11216034",
-    "name": "Opensky Industries, LLC v. Vlsi Technology LLC",
-    "court": "cafc",
-    "date_filed": "2026-12-03",
-    "docket_number": "23-2159",
-    "url": "https://www.courtlistener.com/opinion/11216034/opensky-industries-llc-v-vlsi-technology-llc/",
     "snippet": "",
     "category": "Crypto"
   },
