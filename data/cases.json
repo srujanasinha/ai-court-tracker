@@ -1,5 +1,45 @@
 [
   {
+    "id": "11435559",
+    "name": "State v. Mitchell",
+    "court": "ohioctapp",
+    "date_filed": "2026-12-15",
+    "docket_number": "L-26-00117",
+    "url": "https://www.courtlistener.com/opinion/11435559/state-v-mitchell/",
+    "snippet": "",
+    "category": "AI"
+  },
+  {
+    "id": "11435497",
+    "name": "People v. Benbow",
+    "court": "nyappdiv",
+    "date_filed": "2026-12-15",
+    "docket_number": "Ind No. 01418/21|01418/21|Appeal No. 7716|Case No. 2025-05260|",
+    "url": "https://www.courtlistener.com/opinion/11435497/people-v-benbow/",
+    "snippet": "",
+    "category": "AI"
+  },
+  {
+    "id": "11435576",
+    "name": "Com. v. Osbourne, S.",
+    "court": "pasuperct",
+    "date_filed": "2026-12-15",
+    "docket_number": "1954 EDA 2025",
+    "url": "https://www.courtlistener.com/opinion/11435576/com-v-osbourne-s/",
+    "snippet": "",
+    "category": "AI"
+  },
+  {
+    "id": "11435549",
+    "name": "Benjamin Carlson v. Jacob Rodriguez and Oligo Incorporated",
+    "court": "delch",
+    "date_filed": "2026-12-15",
+    "docket_number": "C.A. No. 2025-1374-BWD",
+    "url": "https://www.courtlistener.com/opinion/11435549/benjamin-carlson-v-jacob-rodriguez-and-oligo-incorporated/",
+    "snippet": "",
+    "category": "Web3"
+  },
+  {
     "id": "11434933",
     "name": "In the Int. of: E.G., Appeal of: B.G.",
     "court": "pasuperct",
@@ -40,6 +80,16 @@
     "category": "AI"
   },
   {
+    "id": "11435046",
+    "name": "Doe v. Discord Inc.",
+    "court": "calctapp1d",
+    "date_filed": "2026-12-14",
+    "docket_number": "A175220",
+    "url": "https://www.courtlistener.com/opinion/11435046/doe-v-discord-inc/",
+    "snippet": "",
+    "category": "Crypto"
+  },
+  {
     "id": "11432767",
     "name": "Mark Kelly v. Pete Hegseth",
     "court": "cadc",
@@ -78,26 +128,6 @@
     "url": "https://www.courtlistener.com/opinion/11433023/in-re-trd/",
     "snippet": "",
     "category": "Crypto"
-  },
-  {
-    "id": "11425894",
-    "name": "State of Washington v. Trump",
-    "court": "ca9",
-    "date_filed": "2026-12-09",
-    "docket_number": "25-1922",
-    "url": "https://www.courtlistener.com/opinion/11425894/state-of-washington-v-trump/",
-    "snippet": "",
-    "category": "AI"
-  },
-  {
-    "id": "11423564",
-    "name": "State v. Dlanor P. Tilton",
-    "court": "scctapp",
-    "date_filed": "2026-12-09",
-    "docket_number": "2023-000075",
-    "url": "https://www.courtlistener.com/opinion/11423564/state-v-dlanor-p-tilton/",
-    "snippet": "",
-    "category": "AI"
   },
   {
     "id": "11430845",
@@ -198,16 +228,6 @@
     "url": "https://www.courtlistener.com/opinion/11402155/people-v-shepherd/",
     "snippet": "",
     "category": "Web3"
-  },
-  {
-    "id": "11313674",
-    "name": "Stephanie Scholl v. Illinois State Police",
-    "court": "ca7",
-    "date_filed": "2026-12-07",
-    "docket_number": "25-1847",
-    "url": "https://www.courtlistener.com/opinion/11313674/stephanie-scholl-v-illinois-state-police/",
-    "snippet": "",
-    "category": "AI"
   },
   {
     "id": "11302893",
@@ -330,16 +350,6 @@
     "category": "Web3"
   },
   {
-    "id": "11072343",
-    "name": "Pantages v. Becker",
-    "court": "ohioctapp",
-    "date_filed": "2026-11-25",
-    "docket_number": "116027",
-    "url": "https://www.courtlistener.com/opinion/11072343/pantages-v-becker/",
-    "snippet": "",
-    "category": "Web3"
-  },
-  {
     "id": "11073712",
     "name": "Ruben Vargas v. the State of Texas",
     "court": "txctapp9",
@@ -386,6 +396,16 @@
     "date_filed": "2026-11-13",
     "docket_number": "Index No. 156455/2025",
     "url": "https://www.courtlistener.com/opinion/11065543/garrett-v-coinbase-inc/",
+    "snippet": "",
+    "category": "Crypto"
+  },
+  {
+    "id": "11061043",
+    "name": "Jackson v. Ventavia Research Group",
+    "court": "ca5",
+    "date_filed": "2026-11-13",
+    "docket_number": "24-40564",
+    "url": "https://www.courtlistener.com/opinion/11061043/jackson-v-ventavia-research-group/",
     "snippet": "",
     "category": "Crypto"
   },
