@@ -1,11 +1,31 @@
 [
   {
+    "id": "11437376",
+    "name": "Young v. Foley",
+    "court": "dcd",
+    "date_filed": "2026-12-16",
+    "docket_number": "Civil Action No. 2019-1373",
+    "url": "https://www.courtlistener.com/opinion/11437376/young-v-foley/",
+    "snippet": "",
+    "category": "AI"
+  },
+  {
     "id": "11436542",
     "name": "State of Iowa v. Jailyn Vontrell Kelly",
     "court": "iowactapp",
     "date_filed": "2026-12-16",
     "docket_number": "25-0866",
     "url": "https://www.courtlistener.com/opinion/11436542/state-of-iowa-v-jailyn-vontrell-kelly/",
+    "snippet": "",
+    "category": "AI"
+  },
+  {
+    "id": "11437809",
+    "name": "In re Roblox Corporation Derivative Litigation",
+    "court": "delch",
+    "date_filed": "2026-12-16",
+    "docket_number": "C.A. No. 2024-1068-KSJM",
+    "url": "https://www.courtlistener.com/opinion/11437809/in-re-roblox-corporation-derivative-litigation/",
     "snippet": "",
     "category": "AI"
   },
@@ -38,6 +58,16 @@
     "url": "https://www.courtlistener.com/opinion/11436350/veronica-villapando-v-mia-aesthetics-clinic-llc/",
     "snippet": "",
     "category": "AI"
+  },
+  {
+    "id": "11437762",
+    "name": "Project on Government Oversight, Inc. v. United States Department of Justice",
+    "court": "dcd",
+    "date_filed": "2026-12-16",
+    "docket_number": "Civil Action No. 2025-2888",
+    "url": "https://www.courtlistener.com/opinion/11437762/project-on-government-oversight-inc-v-united-states-department-of/",
+    "snippet": "",
+    "category": "Crypto"
   },
   {
     "id": "11436470",
@@ -120,16 +150,6 @@
     "category": "AI"
   },
   {
-    "id": "11434775",
-    "name": "Commonwealth v. KalshiEX LLC",
-    "court": "mass",
-    "date_filed": "2026-12-14",
-    "docket_number": "SJC 13906",
-    "url": "https://www.courtlistener.com/opinion/11434775/commonwealth-v-kalshiex-llc/",
-    "snippet": "",
-    "category": "AI"
-  },
-  {
     "id": "11435046",
     "name": "Doe v. Discord Inc.",
     "court": "calctapp1d",
@@ -138,16 +158,6 @@
     "url": "https://www.courtlistener.com/opinion/11435046/doe-v-discord-inc/",
     "snippet": "",
     "category": "Crypto"
-  },
-  {
-    "id": "11432767",
-    "name": "Mark Kelly v. Pete Hegseth",
-    "court": "cadc",
-    "date_filed": "2026-12-11",
-    "docket_number": "26-5070",
-    "url": "https://www.courtlistener.com/opinion/11432767/mark-kelly-v-pete-hegseth/",
-    "snippet": "",
-    "category": "AI"
   },
   {
     "id": "11431461",
@@ -180,16 +190,6 @@
     "category": "AI"
   },
   {
-    "id": "11426046",
-    "name": "Yingchun Xue v. LCP CPTII LLC",
-    "court": "delch",
-    "date_filed": "2026-12-09",
-    "docket_number": "C.A. No. 2025-0729-LM",
-    "url": "https://www.courtlistener.com/opinion/11426046/yingchun-xue-v-lcp-cptii-llc/",
-    "snippet": "",
-    "category": "AI"
-  },
-  {
     "id": "11423541",
     "name": "Sheriff of Broward County v. Jason H. Haber, as Personal Representative of the Estate of Jessie Warren",
     "court": "fladistctapp",
@@ -206,6 +206,16 @@
     "date_filed": "2026-12-09",
     "docket_number": "",
     "url": "https://www.courtlistener.com/opinion/11423513/linda-and-bobby-bridges-co-trustees-of-the-bridges-family-revocable-trust/",
+    "snippet": "",
+    "category": "Crypto"
+  },
+  {
+    "id": "11426046",
+    "name": "Yingchun Xue v. LCP CPTII LLC",
+    "court": "delch",
+    "date_filed": "2026-12-09",
+    "docket_number": "C.A. No. 2025-0729-LM",
+    "url": "https://www.courtlistener.com/opinion/11426046/yingchun-xue-v-lcp-cptii-llc/",
     "snippet": "",
     "category": "Crypto"
   },
@@ -260,16 +270,6 @@
     "category": "Crypto"
   },
   {
-    "id": "11302907",
-    "name": "BLST Northstar, LLC v. Santander Consumer USA, Inc.",
-    "court": "ca8",
-    "date_filed": "2026-12-07",
-    "docket_number": "24-3597",
-    "url": "https://www.courtlistener.com/opinion/11302907/blst-northstar-llc-v-santander-consumer-usa-inc/",
-    "snippet": "",
-    "category": "Crypto"
-  },
-  {
     "id": "11238141",
     "name": "In Re: OpenAI, Inc. Copyright Lit.",
     "court": "ca2",
@@ -296,6 +296,16 @@
     "date_filed": "2026-12-02",
     "docket_number": "N24C-09-104 PAW CCLD",
     "url": "https://www.courtlistener.com/opinion/11195692/amstar-aspen-1-llc-v-aspen-topco-ii-construction-llc/",
+    "snippet": "",
+    "category": "Web3"
+  },
+  {
+    "id": "11437095",
+    "name": "Samson Quinton v. Ravi Patel, Om Carrollton Oil, Inc. D/B/A Shell and Xyz Insurance Company",
+    "court": "lactapp",
+    "date_filed": "2026-12-01",
+    "docket_number": "2026-CA-0401",
+    "url": "https://www.courtlistener.com/opinion/11437095/samson-quinton-v-ravi-patel-om-carrollton-oil-inc-dba-shell-and-xyz/",
     "snippet": "",
     "category": "Web3"
   },
@@ -396,16 +406,6 @@
     "date_filed": "2026-11-13",
     "docket_number": "Index No. 156455/2025",
     "url": "https://www.courtlistener.com/opinion/11065543/garrett-v-coinbase-inc/",
-    "snippet": "",
-    "category": "Crypto"
-  },
-  {
-    "id": "11061043",
-    "name": "Jackson v. Ventavia Research Group",
-    "court": "ca5",
-    "date_filed": "2026-11-13",
-    "docket_number": "24-40564",
-    "url": "https://www.courtlistener.com/opinion/11061043/jackson-v-ventavia-research-group/",
     "snippet": "",
     "category": "Crypto"
   },
@@ -580,16 +580,6 @@
     "category": "Web3"
   },
   {
-    "id": "10981358",
-    "name": "China Cornici Co. v. United States",
-    "court": "cit",
-    "date_filed": "2026-09-23",
-    "docket_number": "23-00216 23-00217",
-    "url": "https://www.courtlistener.com/opinion/10981358/china-cornici-co-v-united-states/",
-    "snippet": "",
-    "category": "Crypto"
-  },
-  {
     "id": "10978163",
     "name": "CreateAI Holdings, Inc. F/K/A TuSimple Holdings, Inc. v. Bot Auto TX Inc.",
     "court": "txctapp15",
@@ -678,16 +668,6 @@
     "url": "https://www.courtlistener.com/opinion/10877276/netchoice-llc-v-david-yost/",
     "snippet": "",
     "category": "AI"
-  },
-  {
-    "id": "10875924",
-    "name": "Matter of 170 W. End Ave. Owners Corp. v. Centennial El. Indus. Inc.",
-    "court": "nyappdiv",
-    "date_filed": "2026-06-16",
-    "docket_number": "Index No. 160333/23|Appeal No. 6893-6894|Case No. 2025-01991, 2025-05569|",
-    "url": "https://www.courtlistener.com/opinion/10875924/matter-of-170-w-end-ave-owners-corp-v-centennial-el-indus-inc/",
-    "snippet": "",
-    "category": "Web3"
   },
   {
     "id": "10872108",
