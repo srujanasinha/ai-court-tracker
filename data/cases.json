@@ -1,5 +1,55 @@
 [
   {
+    "id": "11448930",
+    "name": "State of Louisiana v. Frank Ford Cosey",
+    "court": "la",
+    "date_filed": "2026-12-17",
+    "docket_number": "2025-KA-01157",
+    "url": "https://www.courtlistener.com/opinion/11448930/state-of-louisiana-v-frank-ford-cosey/",
+    "snippet": "",
+    "category": "AI"
+  },
+  {
+    "id": "11448186",
+    "name": "State ex rel. Schaffer v. Trumbull Cty. Auditor's Office",
+    "court": "ohio",
+    "date_filed": "2026-12-17",
+    "docket_number": "2025-1506",
+    "url": "https://www.courtlistener.com/opinion/11448186/state-ex-rel-schaffer-v-trumbull-cty-auditors-office/",
+    "snippet": "",
+    "category": "AI"
+  },
+  {
+    "id": "11448530",
+    "name": "Kove Io, Inc. v. Amazon Web Services, Inc.",
+    "court": "cafc",
+    "date_filed": "2026-12-17",
+    "docket_number": "24-2350",
+    "url": "https://www.courtlistener.com/opinion/11448530/kove-io-inc-v-amazon-web-services-inc/",
+    "snippet": "",
+    "category": "AI"
+  },
+  {
+    "id": "11449859",
+    "name": "Untitled Texas Attorney General Opinion: KP-0549",
+    "court": "texag",
+    "date_filed": "2026-12-17",
+    "docket_number": "KP-0549",
+    "url": "https://www.courtlistener.com/opinion/11449859/untitled-texas-attorney-general-opinion-kp-0549/",
+    "snippet": "",
+    "category": "AI"
+  },
+  {
+    "id": "11448185",
+    "name": "State ex rel. Sunny Farms Landfill, L.L.C. v. Seneca Cty. Bd. of Health",
+    "court": "ohio",
+    "date_filed": "2026-12-17",
+    "docket_number": "2023-0676",
+    "url": "https://www.courtlistener.com/opinion/11448185/state-ex-rel-sunny-farms-landfill-llc-v-seneca-cty-bd-of-health/",
+    "snippet": "",
+    "category": "Web3"
+  },
+  {
     "id": "11437376",
     "name": "Young v. Foley",
     "court": "dcd",
@@ -90,16 +140,6 @@
     "category": "AI"
   },
   {
-    "id": "11435497",
-    "name": "People v. Benbow",
-    "court": "nyappdiv",
-    "date_filed": "2026-12-15",
-    "docket_number": "Ind No. 01418/21|01418/21|Appeal No. 7716|Case No. 2025-05260|",
-    "url": "https://www.courtlistener.com/opinion/11435497/people-v-benbow/",
-    "snippet": "",
-    "category": "AI"
-  },
-  {
     "id": "11435576",
     "name": "Com. v. Osbourne, S.",
     "court": "pasuperct",
@@ -120,32 +160,12 @@
     "category": "Web3"
   },
   {
-    "id": "11434933",
-    "name": "In the Int. of: E.G., Appeal of: B.G.",
-    "court": "pasuperct",
-    "date_filed": "2026-12-14",
-    "docket_number": "627 EDA 2026",
-    "url": "https://www.courtlistener.com/opinion/11434933/in-the-int-of-eg-appeal-of-bg/",
-    "snippet": "",
-    "category": "AI"
-  },
-  {
     "id": "11435053",
     "name": "DeJesse v. MRV Marketing, LLC",
     "court": "calctapp4d3",
     "date_filed": "2026-12-14",
     "docket_number": "G065286",
     "url": "https://www.courtlistener.com/opinion/11435053/dejesse-v-mrv-marketing-llc/",
-    "snippet": "",
-    "category": "AI"
-  },
-  {
-    "id": "11435043",
-    "name": "Shango Butler v. Experian Information Solutions, Inc.",
-    "court": "ca7",
-    "date_filed": "2026-12-14",
-    "docket_number": "25-2957",
-    "url": "https://www.courtlistener.com/opinion/11435043/shango-butler-v-experian-information-solutions-inc/",
     "snippet": "",
     "category": "AI"
   },
@@ -178,16 +198,6 @@
     "url": "https://www.courtlistener.com/opinion/11433023/in-re-trd/",
     "snippet": "",
     "category": "Crypto"
-  },
-  {
-    "id": "11430845",
-    "name": "Viviane Stuart a/k/a Viviane Ais v. People of the Virgin Islands",
-    "court": "virginislands",
-    "date_filed": "2026-12-09",
-    "docket_number": "SCT-Crim-2023-0005",
-    "url": "https://www.courtlistener.com/opinion/11430845/viviane-stuart-aka-viviane-ais-v-people-of-the-virgin-islands/",
-    "snippet": "",
-    "category": "AI"
   },
   {
     "id": "11423541",
@@ -346,16 +356,6 @@
     "date_filed": "2026-11-25",
     "docket_number": "S-26-0098",
     "url": "https://www.courtlistener.com/opinion/11216493/american-cryptofed-dao-llc-v-chuck-gray-in-his-official-capacity-as/",
-    "snippet": "",
-    "category": "Web3"
-  },
-  {
-    "id": "11072344",
-    "name": "Intelycare, Inc. v. DMD Mgt., Inc.",
-    "court": "ohioctapp",
-    "date_filed": "2026-11-25",
-    "docket_number": "116166",
-    "url": "https://www.courtlistener.com/opinion/11072344/intelycare-inc-v-dmd-mgt-inc/",
     "snippet": "",
     "category": "Web3"
   },
