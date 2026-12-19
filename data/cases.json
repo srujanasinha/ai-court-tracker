@@ -1,5 +1,105 @@
 [
   {
+    "id": "11450844",
+    "name": "STATE v. SPRY",
+    "court": "nc",
+    "date_filed": "2026-12-18",
+    "docket_number": "65PA25",
+    "url": "https://www.courtlistener.com/opinion/11450844/state-v-spry/",
+    "snippet": "",
+    "category": "AI"
+  },
+  {
+    "id": "11451221",
+    "name": "Investview, Inc. v. UIU Holdings LLC",
+    "court": "delsuperct",
+    "date_filed": "2026-12-18",
+    "docket_number": "N26C-01-448 KMM CCLD",
+    "url": "https://www.courtlistener.com/opinion/11451221/investview-inc-v-uiu-holdings-llc/",
+    "snippet": "",
+    "category": "AI"
+  },
+  {
+    "id": "11451253",
+    "name": "Freestyle World, Inc. v. United States",
+    "court": "cit",
+    "date_filed": "2026-12-18",
+    "docket_number": "26-01088",
+    "url": "https://www.courtlistener.com/opinion/11451253/freestyle-world-inc-v-united-states/",
+    "snippet": "",
+    "category": "AI"
+  },
+  {
+    "id": "11450303",
+    "name": "Tunstall v. the Solomon Law Group, P. A.",
+    "court": "fladistctapp",
+    "date_filed": "2026-12-18",
+    "docket_number": "2D2026-0678",
+    "url": "https://www.courtlistener.com/opinion/11450303/tunstall-v-the-solomon-law-group-p-a/",
+    "snippet": "",
+    "category": "AI"
+  },
+  {
+    "id": "11450849",
+    "name": "STATE EX REL. JACKSON v. TIKTOK INC.",
+    "court": "nc",
+    "date_filed": "2026-12-18",
+    "docket_number": "349A25",
+    "url": "https://www.courtlistener.com/opinion/11450849/state-ex-rel-jackson-v-tiktok-inc/",
+    "snippet": "",
+    "category": "Web3"
+  },
+  {
+    "id": "11451301",
+    "name": "Cifizzari v. Town of Milford",
+    "court": "ca1",
+    "date_filed": "2026-12-18",
+    "docket_number": "25-1667",
+    "url": "https://www.courtlistener.com/opinion/11451301/cifizzari-v-town-of-milford/",
+    "snippet": "",
+    "category": "Crypto"
+  },
+  {
+    "id": "11450413",
+    "name": "In re Removal of Miami Twp. Fiscal Officer Matthews",
+    "court": "ohioctapp",
+    "date_filed": "2026-12-18",
+    "docket_number": "30882",
+    "url": "https://www.courtlistener.com/opinion/11450413/in-re-removal-of-miami-twp-fiscal-officer-matthews/",
+    "snippet": "",
+    "category": "Crypto"
+  },
+  {
+    "id": "11450847",
+    "name": "STATE v. HICKMAN",
+    "court": "nc",
+    "date_filed": "2026-12-18",
+    "docket_number": "328PA25",
+    "url": "https://www.courtlistener.com/opinion/11450847/state-v-hickman/",
+    "snippet": "",
+    "category": "Crypto"
+  },
+  {
+    "id": "11450503",
+    "name": "Gilbert Porterfield Self, Sr. v. State of Alabama",
+    "court": "alacrimapp",
+    "date_filed": "2026-12-18",
+    "docket_number": "CR-2025-0982",
+    "url": "https://www.courtlistener.com/opinion/11450503/gilbert-porterfield-self-sr-v-state-of-alabama/",
+    "snippet": "",
+    "category": "Crypto"
+  },
+  {
+    "id": "11451334",
+    "name": "Marriage of Vembu & Srinivasan",
+    "court": "calctapp1d",
+    "date_filed": "2026-12-18",
+    "docket_number": "A172329",
+    "url": "https://www.courtlistener.com/opinion/11451334/marriage-of-vembu-srinivasan/",
+    "snippet": "",
+    "category": "Crypto"
+  },
+  {
     "id": "11448930",
     "name": "State of Louisiana v. Frank Ford Cosey",
     "court": "la",
@@ -16,6 +116,16 @@
     "date_filed": "2026-12-17",
     "docket_number": "2025-1506",
     "url": "https://www.courtlistener.com/opinion/11448186/state-ex-rel-schaffer-v-trumbull-cty-auditors-office/",
+    "snippet": "",
+    "category": "AI"
+  },
+  {
+    "id": "11451223",
+    "name": "HASH Asset Management Ltd. v. DMA LABS, INC.",
+    "court": "delsuperct",
+    "date_filed": "2026-12-17",
+    "docket_number": "N26C-02-622 SKR CCLD",
+    "url": "https://www.courtlistener.com/opinion/11451223/hash-asset-management-ltd-v-dma-labs-inc/",
     "snippet": "",
     "category": "AI"
   },
@@ -90,26 +200,6 @@
     "category": "AI"
   },
   {
-    "id": "11436562",
-    "name": "Jasmine Montejo, as of The Estate of Joshua Pierce v. State of Iowa, Jacob Wenzel and Alex Ehlers",
-    "court": "iowactapp",
-    "date_filed": "2026-12-16",
-    "docket_number": "25-1976",
-    "url": "https://www.courtlistener.com/opinion/11436562/jasmine-montejo-as-of-the-estate-of-joshua-pierce-v-state-of-iowa-jacob/",
-    "snippet": "",
-    "category": "AI"
-  },
-  {
-    "id": "11436350",
-    "name": "Veronica Villapando v. Mia Aesthetics Clinic, LLC",
-    "court": "fladistctapp",
-    "date_filed": "2026-12-16",
-    "docket_number": "3D2025-2152",
-    "url": "https://www.courtlistener.com/opinion/11436350/veronica-villapando-v-mia-aesthetics-clinic-llc/",
-    "snippet": "",
-    "category": "AI"
-  },
-  {
     "id": "11437762",
     "name": "Project on Government Oversight, Inc. v. United States Department of Justice",
     "court": "dcd",
@@ -128,26 +218,6 @@
     "url": "https://www.courtlistener.com/opinion/11436470/michael-francis-hronis-v-state-of-florida/",
     "snippet": "",
     "category": "Crypto"
-  },
-  {
-    "id": "11435559",
-    "name": "State v. Mitchell",
-    "court": "ohioctapp",
-    "date_filed": "2026-12-15",
-    "docket_number": "L-26-00117",
-    "url": "https://www.courtlistener.com/opinion/11435559/state-v-mitchell/",
-    "snippet": "",
-    "category": "AI"
-  },
-  {
-    "id": "11435576",
-    "name": "Com. v. Osbourne, S.",
-    "court": "pasuperct",
-    "date_filed": "2026-12-15",
-    "docket_number": "1954 EDA 2025",
-    "url": "https://www.courtlistener.com/opinion/11435576/com-v-osbourne-s/",
-    "snippet": "",
-    "category": "AI"
   },
   {
     "id": "11435549",
@@ -180,42 +250,12 @@
     "category": "Crypto"
   },
   {
-    "id": "11431461",
-    "name": "In Re: Certification of Need for Additional Judges",
-    "court": "fla",
-    "date_filed": "2026-12-10",
-    "docket_number": "SC2026-1828",
-    "url": "https://www.courtlistener.com/opinion/11431461/in-re-certification-of-need-for-additional-judges/",
-    "snippet": "",
-    "category": "AI"
-  },
-  {
     "id": "11433023",
     "name": "In re T.R.D.",
     "court": "utahctapp",
     "date_filed": "2026-12-10",
     "docket_number": "Case No. 20251087-CA",
     "url": "https://www.courtlistener.com/opinion/11433023/in-re-trd/",
-    "snippet": "",
-    "category": "Crypto"
-  },
-  {
-    "id": "11423541",
-    "name": "Sheriff of Broward County v. Jason H. Haber, as Personal Representative of the Estate of Jessie Warren",
-    "court": "fladistctapp",
-    "date_filed": "2026-12-09",
-    "docket_number": "4D2025-3345",
-    "url": "https://www.courtlistener.com/opinion/11423541/sheriff-of-broward-county-v-jason-h-haber-as-personal-representative-of/",
-    "snippet": "",
-    "category": "Crypto"
-  },
-  {
-    "id": "11423513",
-    "name": "Linda and Bobby Bridges, Co-Trustees of the Bridges Family Revocable Trust v. Dgs Land Co., LLC",
-    "court": "arkctapp",
-    "date_filed": "2026-12-09",
-    "docket_number": "",
-    "url": "https://www.courtlistener.com/opinion/11423513/linda-and-bobby-bridges-co-trustees-of-the-bridges-family-revocable-trust/",
     "snippet": "",
     "category": "Crypto"
   },
@@ -290,16 +330,6 @@
     "category": "AI"
   },
   {
-    "id": "11238997",
-    "name": "Beatty v. Trump",
-    "court": "dcd",
-    "date_filed": "2026-12-04",
-    "docket_number": "Civil Action No. 2025-4480",
-    "url": "https://www.courtlistener.com/opinion/11238997/beatty-v-trump/",
-    "snippet": "",
-    "category": "Crypto"
-  },
-  {
     "id": "11195692",
     "name": "Amstar-Aspen 1, LLC v. Aspen Topco II Construction, LLC",
     "court": "delsuperct",
@@ -320,32 +350,12 @@
     "category": "Web3"
   },
   {
-    "id": "11183661",
-    "name": "Bennett v. VXI Global Solutions",
-    "court": "calctapp2d",
-    "date_filed": "2026-12-01",
-    "docket_number": "B346763M",
-    "url": "https://www.courtlistener.com/opinion/11183661/bennett-v-vxi-global-solutions/",
-    "snippet": "",
-    "category": "Web3"
-  },
-  {
     "id": "11185397",
     "name": "United States v. Joseph",
     "court": "ca1",
     "date_filed": "2026-12-01",
     "docket_number": "25-1610",
     "url": "https://www.courtlistener.com/opinion/11185397/united-states-v-joseph/",
-    "snippet": "",
-    "category": "Crypto"
-  },
-  {
-    "id": "11147339",
-    "name": "Shareholder Representative Services LLC, in its capacity as representative v. Extreme Reach, Inc. and GCM Digital Parent, Inc.",
-    "court": "delch",
-    "date_filed": "2026-11-30",
-    "docket_number": "2025-1439 KMM",
-    "url": "https://www.courtlistener.com/opinion/11147339/shareholder-representative-services-llc-in-its-capacity-as-representative/",
     "snippet": "",
     "category": "Crypto"
   },
@@ -520,16 +530,6 @@
     "category": "Web3"
   },
   {
-    "id": "11048350",
-    "name": "Methodist Church v. Balt.-Wash. Conf. of United Meth. Church",
-    "court": "mdctspecapp",
-    "date_filed": "2026-10-05",
-    "docket_number": "1812/24",
-    "url": "https://www.courtlistener.com/opinion/11048350/methodist-church-v-balt-wash-conf-of-united-meth-church/",
-    "snippet": "",
-    "category": "Crypto"
-  },
-  {
     "id": "11046391",
     "name": "State of Minnesota v. Tremaine Michael Bucholz",
     "court": "minn",
@@ -578,16 +578,6 @@
     "url": "https://www.courtlistener.com/opinion/10980711/cannon-v-united-states/",
     "snippet": "",
     "category": "Web3"
-  },
-  {
-    "id": "10978163",
-    "name": "CreateAI Holdings, Inc. F/K/A TuSimple Holdings, Inc. v. Bot Auto TX Inc.",
-    "court": "txctapp15",
-    "date_filed": "2026-09-15",
-    "docket_number": "15-25-00001-CV",
-    "url": "https://www.courtlistener.com/opinion/10978163/createai-holdings-inc-fka-tusimple-holdings-inc-v-bot-auto-tx-inc/",
-    "snippet": "",
-    "category": "AI"
   },
   {
     "id": "10966090",
@@ -678,16 +668,6 @@
     "url": "https://www.courtlistener.com/opinion/10872108/state-ex-rel-yost-v-google-llc/",
     "snippet": "",
     "category": "AI"
-  },
-  {
-    "id": "10870344",
-    "name": "Wave Digital Assets, LLC v. United States",
-    "court": "uscfc",
-    "date_filed": "2026-06-01",
-    "docket_number": "25-928",
-    "url": "https://www.courtlistener.com/opinion/10870344/wave-digital-assets-llc-v-united-states/",
-    "snippet": "",
-    "category": "Crypto"
   },
   {
     "id": "10814875",
