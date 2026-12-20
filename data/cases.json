@@ -1,5 +1,15 @@
 [
   {
+    "id": "11451441",
+    "name": "Moe v. Wilson",
+    "court": "ohio",
+    "date_filed": "2026-12-19",
+    "docket_number": "2025-0472",
+    "url": "https://www.courtlistener.com/opinion/11451441/moe-v-wilson/",
+    "snippet": "",
+    "category": "AI"
+  },
+  {
     "id": "11450844",
     "name": "STATE v. SPRY",
     "court": "nc",
@@ -166,16 +176,6 @@
     "date_filed": "2026-12-16",
     "docket_number": "Civil Action No. 2019-1373",
     "url": "https://www.courtlistener.com/opinion/11437376/young-v-foley/",
-    "snippet": "",
-    "category": "AI"
-  },
-  {
-    "id": "11436542",
-    "name": "State of Iowa v. Jailyn Vontrell Kelly",
-    "court": "iowactapp",
-    "date_filed": "2026-12-16",
-    "docket_number": "25-0866",
-    "url": "https://www.courtlistener.com/opinion/11436542/state-of-iowa-v-jailyn-vontrell-kelly/",
     "snippet": "",
     "category": "AI"
   },
