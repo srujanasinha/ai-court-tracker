@@ -1,5 +1,35 @@
 [
   {
+    "id": "11452280",
+    "name": "In re Application of Kingwood Solar I, L.L.C.",
+    "court": "ohio",
+    "date_filed": "2026-12-21",
+    "docket_number": "2023-1286",
+    "url": "https://www.courtlistener.com/opinion/11452280/in-re-application-of-kingwood-solar-i-llc/",
+    "snippet": "",
+    "category": "AI"
+  },
+  {
+    "id": "11452293",
+    "name": "Mathieu v. Commonwealth",
+    "court": "mass",
+    "date_filed": "2026-12-21",
+    "docket_number": "SJC 13884",
+    "url": "https://www.courtlistener.com/opinion/11452293/mathieu-v-commonwealth/",
+    "snippet": "",
+    "category": "AI"
+  },
+  {
+    "id": "11452257",
+    "name": "State v. Singh",
+    "court": "ohio",
+    "date_filed": "2026-12-20",
+    "docket_number": "2024-1043",
+    "url": "https://www.courtlistener.com/opinion/11452257/state-v-singh/",
+    "snippet": "",
+    "category": "AI"
+  },
+  {
     "id": "11451441",
     "name": "Moe v. Wilson",
     "court": "ohio",
@@ -58,26 +88,6 @@
     "url": "https://www.courtlistener.com/opinion/11450849/state-ex-rel-jackson-v-tiktok-inc/",
     "snippet": "",
     "category": "Web3"
-  },
-  {
-    "id": "11451301",
-    "name": "Cifizzari v. Town of Milford",
-    "court": "ca1",
-    "date_filed": "2026-12-18",
-    "docket_number": "25-1667",
-    "url": "https://www.courtlistener.com/opinion/11451301/cifizzari-v-town-of-milford/",
-    "snippet": "",
-    "category": "Crypto"
-  },
-  {
-    "id": "11450413",
-    "name": "In re Removal of Miami Twp. Fiscal Officer Matthews",
-    "court": "ohioctapp",
-    "date_filed": "2026-12-18",
-    "docket_number": "30882",
-    "url": "https://www.courtlistener.com/opinion/11450413/in-re-removal-of-miami-twp-fiscal-officer-matthews/",
-    "snippet": "",
-    "category": "Crypto"
   },
   {
     "id": "11450847",
@@ -150,16 +160,6 @@
     "category": "AI"
   },
   {
-    "id": "11449859",
-    "name": "Untitled Texas Attorney General Opinion: KP-0549",
-    "court": "texag",
-    "date_filed": "2026-12-17",
-    "docket_number": "KP-0549",
-    "url": "https://www.courtlistener.com/opinion/11449859/untitled-texas-attorney-general-opinion-kp-0549/",
-    "snippet": "",
-    "category": "AI"
-  },
-  {
     "id": "11448185",
     "name": "State ex rel. Sunny Farms Landfill, L.L.C. v. Seneca Cty. Bd. of Health",
     "court": "ohio",
@@ -168,16 +168,6 @@
     "url": "https://www.courtlistener.com/opinion/11448185/state-ex-rel-sunny-farms-landfill-llc-v-seneca-cty-bd-of-health/",
     "snippet": "",
     "category": "Web3"
-  },
-  {
-    "id": "11437376",
-    "name": "Young v. Foley",
-    "court": "dcd",
-    "date_filed": "2026-12-16",
-    "docket_number": "Civil Action No. 2019-1373",
-    "url": "https://www.courtlistener.com/opinion/11437376/young-v-foley/",
-    "snippet": "",
-    "category": "AI"
   },
   {
     "id": "11437809",
@@ -206,16 +196,6 @@
     "date_filed": "2026-12-16",
     "docket_number": "Civil Action No. 2025-2888",
     "url": "https://www.courtlistener.com/opinion/11437762/project-on-government-oversight-inc-v-united-states-department-of/",
-    "snippet": "",
-    "category": "Crypto"
-  },
-  {
-    "id": "11436470",
-    "name": "Michael Francis Hronis v. State of Florida",
-    "court": "fladistctapp",
-    "date_filed": "2026-12-16",
-    "docket_number": "4D2026-1712",
-    "url": "https://www.courtlistener.com/opinion/11436470/michael-francis-hronis-v-state-of-florida/",
     "snippet": "",
     "category": "Crypto"
   },
@@ -330,16 +310,6 @@
     "category": "AI"
   },
   {
-    "id": "11195692",
-    "name": "Amstar-Aspen 1, LLC v. Aspen Topco II Construction, LLC",
-    "court": "delsuperct",
-    "date_filed": "2026-12-02",
-    "docket_number": "N24C-09-104 PAW CCLD",
-    "url": "https://www.courtlistener.com/opinion/11195692/amstar-aspen-1-llc-v-aspen-topco-ii-construction-llc/",
-    "snippet": "",
-    "category": "Web3"
-  },
-  {
     "id": "11437095",
     "name": "Samson Quinton v. Ravi Patel, Om Carrollton Oil, Inc. D/B/A Shell and Xyz Insurance Company",
     "court": "lactapp",
@@ -410,16 +380,6 @@
     "category": "AI"
   },
   {
-    "id": "11065543",
-    "name": "Garrett v. Coinbase, Inc.",
-    "court": "nysupctnewyork",
-    "date_filed": "2026-11-13",
-    "docket_number": "Index No. 156455/2025",
-    "url": "https://www.courtlistener.com/opinion/11065543/garrett-v-coinbase-inc/",
-    "snippet": "",
-    "category": "Crypto"
-  },
-  {
     "id": "11060400",
     "name": "Minnie Sarwal v. Nephrosant, Inc.",
     "court": "delch",
@@ -428,16 +388,6 @@
     "url": "https://www.courtlistener.com/opinion/11060400/minnie-sarwal-v-nephrosant-inc/",
     "snippet": "",
     "category": "AI"
-  },
-  {
-    "id": "11054115",
-    "name": "Wolcott Family Living Trust v. CASL, LLC",
-    "court": "orctapp",
-    "date_filed": "2026-11-04",
-    "docket_number": "A183856",
-    "url": "https://www.courtlistener.com/opinion/11054115/wolcott-family-living-trust-v-casl-llc/",
-    "snippet": "",
-    "category": "Crypto"
   },
   {
     "id": "11057898",
