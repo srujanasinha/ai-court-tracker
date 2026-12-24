@@ -1,11 +1,101 @@
 [
   {
+    "id": "11454581",
+    "name": "O.R. v. State of California",
+    "court": "calctapp1d",
+    "date_filed": "2026-12-23",
+    "docket_number": "A172191",
+    "url": "https://www.courtlistener.com/opinion/11454581/or-v-state-of-california/",
+    "snippet": "",
+    "category": "AI"
+  },
+  {
+    "id": "11454776",
+    "name": "Richard D. Paisner v. NVIDIA Corporation",
+    "court": "delch",
+    "date_filed": "2026-12-23",
+    "docket_number": "C.A. No. 2026-0063-DG",
+    "url": "https://www.courtlistener.com/opinion/11454776/richard-d-paisner-v-nvidia-corporation/",
+    "snippet": "",
+    "category": "AI"
+  },
+  {
+    "id": "11454303",
+    "name": "State v. Parks",
+    "court": "ohioctapp",
+    "date_filed": "2026-12-23",
+    "docket_number": "C-250693",
+    "url": "https://www.courtlistener.com/opinion/11454303/state-v-parks/",
+    "snippet": "",
+    "category": "AI"
+  },
+  {
     "id": "11454007",
     "name": "State ex rel. Wilson v. Cent. Tobacco & Stuff, Inc.",
     "court": "ohio",
     "date_filed": "2026-12-23",
     "docket_number": "2025-1510",
     "url": "https://www.courtlistener.com/opinion/11454007/state-ex-rel-wilson-v-cent-tobacco-stuff-inc/",
+    "snippet": "",
+    "category": "AI"
+  },
+  {
+    "id": "11454526",
+    "name": "Association for Education Finance and Policy, Inc. v. McMahon",
+    "court": "dcd",
+    "date_filed": "2026-12-23",
+    "docket_number": "Civil Action No. 2025-0999",
+    "url": "https://www.courtlistener.com/opinion/11454526/association-for-education-finance-and-policy-inc-v-mcmahon/",
+    "snippet": "",
+    "category": "Crypto"
+  },
+  {
+    "id": "11452944",
+    "name": "Shekil Berthier v. People of the Virgin Islands",
+    "court": "virginislands",
+    "date_filed": "2026-12-22",
+    "docket_number": "SCT-Crim-2023-0002",
+    "url": "https://www.courtlistener.com/opinion/11452944/shekil-berthier-v-people-of-the-virgin-islands/",
+    "snippet": "",
+    "category": "AI"
+  },
+  {
+    "id": "11454594",
+    "name": "State v. Wymer",
+    "court": "ohioctapp",
+    "date_filed": "2026-12-22",
+    "docket_number": "OT-26-011",
+    "url": "https://www.courtlistener.com/opinion/11454594/state-v-wymer/",
+    "snippet": "",
+    "category": "AI"
+  },
+  {
+    "id": "11453258",
+    "name": "Everloving Home Health v. Amirian",
+    "court": "calctapp2d",
+    "date_filed": "2026-12-22",
+    "docket_number": "B349733M",
+    "url": "https://www.courtlistener.com/opinion/11453258/everloving-home-health-v-amirian/",
+    "snippet": "",
+    "category": "Web3"
+  },
+  {
+    "id": "11452617",
+    "name": "People v. Banuelos",
+    "court": "illappct",
+    "date_filed": "2026-12-21",
+    "docket_number": "4-25-1178",
+    "url": "https://www.courtlistener.com/opinion/11452617/people-v-banuelos/",
+    "snippet": "",
+    "category": "AI"
+  },
+  {
+    "id": "11452280",
+    "name": "In re Application of Kingwood Solar I, L.L.C.",
+    "court": "ohio",
+    "date_filed": "2026-12-21",
+    "docket_number": "2023-1286",
+    "url": "https://www.courtlistener.com/opinion/11452280/in-re-application-of-kingwood-solar-i-llc/",
     "snippet": "",
     "category": "AI"
   },
@@ -30,12 +120,52 @@
     "category": "Crypto"
   },
   {
+    "id": "11452616",
+    "name": "People v. Buie",
+    "court": "illappct",
+    "date_filed": "2026-12-21",
+    "docket_number": "1-25-0439",
+    "url": "https://www.courtlistener.com/opinion/11452616/people-v-buie/",
+    "snippet": "",
+    "category": "Crypto"
+  },
+  {
+    "id": "11452379",
+    "name": "Berkley Insurance Company v. Zagg, Inc.",
+    "court": "delsuperct",
+    "date_filed": "2026-12-21",
+    "docket_number": "N25C-12-306 PAW CCLD",
+    "url": "https://www.courtlistener.com/opinion/11452379/berkley-insurance-company-v-zagg-inc/",
+    "snippet": "",
+    "category": "Crypto"
+  },
+  {
     "id": "11452257",
     "name": "State v. Singh",
     "court": "ohio",
     "date_filed": "2026-12-20",
     "docket_number": "2024-1043",
     "url": "https://www.courtlistener.com/opinion/11452257/state-v-singh/",
+    "snippet": "",
+    "category": "AI"
+  },
+  {
+    "id": "11451441",
+    "name": "Moe v. Wilson",
+    "court": "ohio",
+    "date_filed": "2026-12-19",
+    "docket_number": "2025-0472",
+    "url": "https://www.courtlistener.com/opinion/11451441/moe-v-wilson/",
+    "snippet": "",
+    "category": "AI"
+  },
+  {
+    "id": "11454150",
+    "name": "Porchia , Jr. (Larry) v. State",
+    "court": "nev",
+    "date_filed": "2026-12-18",
+    "docket_number": "89768",
+    "url": "https://www.courtlistener.com/opinion/11454150/porchia-jr-larry-v-state/",
     "snippet": "",
     "category": "AI"
   },
@@ -68,6 +198,16 @@
     "url": "https://www.courtlistener.com/opinion/11450303/tunstall-v-the-solomon-law-group-p-a/",
     "snippet": "",
     "category": "AI"
+  },
+  {
+    "id": "11450849",
+    "name": "STATE EX REL. JACKSON v. TIKTOK INC.",
+    "court": "nc",
+    "date_filed": "2026-12-18",
+    "docket_number": "349A25",
+    "url": "https://www.courtlistener.com/opinion/11450849/state-ex-rel-jackson-v-tiktok-inc/",
+    "snippet": "",
+    "category": "Web3"
   },
   {
     "id": "11451301",
@@ -110,6 +250,16 @@
     "category": "Crypto"
   },
   {
+    "id": "11451334",
+    "name": "Marriage of Vembu & Srinivasan",
+    "court": "calctapp1d",
+    "date_filed": "2026-12-18",
+    "docket_number": "A172329",
+    "url": "https://www.courtlistener.com/opinion/11451334/marriage-of-vembu-srinivasan/",
+    "snippet": "",
+    "category": "Crypto"
+  },
+  {
     "id": "11451223",
     "name": "HASH Asset Management Ltd. v. DMA LABS, INC.",
     "court": "delsuperct",
@@ -120,34 +270,14 @@
     "category": "AI"
   },
   {
-    "id": "11448530",
-    "name": "Kove Io, Inc. v. Amazon Web Services, Inc.",
-    "court": "cafc",
+    "id": "11448185",
+    "name": "State ex rel. Sunny Farms Landfill, L.L.C. v. Seneca Cty. Bd. of Health",
+    "court": "ohio",
     "date_filed": "2026-12-17",
-    "docket_number": "24-2350",
-    "url": "https://www.courtlistener.com/opinion/11448530/kove-io-inc-v-amazon-web-services-inc/",
+    "docket_number": "2023-0676",
+    "url": "https://www.courtlistener.com/opinion/11448185/state-ex-rel-sunny-farms-landfill-llc-v-seneca-cty-bd-of-health/",
     "snippet": "",
-    "category": "AI"
-  },
-  {
-    "id": "11437809",
-    "name": "In re Roblox Corporation Derivative Litigation",
-    "court": "delch",
-    "date_filed": "2026-12-16",
-    "docket_number": "C.A. No. 2024-1068-KSJM",
-    "url": "https://www.courtlistener.com/opinion/11437809/in-re-roblox-corporation-derivative-litigation/",
-    "snippet": "",
-    "category": "AI"
-  },
-  {
-    "id": "11436254",
-    "name": "Halna du Fretay v. Finley",
-    "court": "ncctapp",
-    "date_filed": "2026-12-16",
-    "docket_number": "26-86",
-    "url": "https://www.courtlistener.com/opinion/11436254/halna-du-fretay-v-finley/",
-    "snippet": "",
-    "category": "AI"
+    "category": "Web3"
   },
   {
     "id": "11437762",
@@ -160,14 +290,24 @@
     "category": "Crypto"
   },
   {
-    "id": "11436470",
-    "name": "Michael Francis Hronis v. State of Florida",
-    "court": "fladistctapp",
+    "id": "11437809",
+    "name": "In re Roblox Corporation Derivative Litigation",
+    "court": "delch",
     "date_filed": "2026-12-16",
-    "docket_number": "4D2026-1712",
-    "url": "https://www.courtlistener.com/opinion/11436470/michael-francis-hronis-v-state-of-florida/",
+    "docket_number": "C.A. No. 2024-1068-KSJM",
+    "url": "https://www.courtlistener.com/opinion/11437809/in-re-roblox-corporation-derivative-litigation/",
     "snippet": "",
     "category": "Crypto"
+  },
+  {
+    "id": "11435549",
+    "name": "Benjamin Carlson v. Jacob Rodriguez and Oligo Incorporated",
+    "court": "delch",
+    "date_filed": "2026-12-15",
+    "docket_number": "C.A. No. 2025-1374-BWD",
+    "url": "https://www.courtlistener.com/opinion/11435549/benjamin-carlson-v-jacob-rodriguez-and-oligo-incorporated/",
+    "snippet": "",
+    "category": "Web3"
   },
   {
     "id": "11435053",
@@ -176,16 +316,6 @@
     "date_filed": "2026-12-14",
     "docket_number": "G065286",
     "url": "https://www.courtlistener.com/opinion/11435053/dejesse-v-mrv-marketing-llc/",
-    "snippet": "",
-    "category": "AI"
-  },
-  {
-    "id": "11452751",
-    "name": "People v. Manzanillo",
-    "court": "nycrimctbronx",
-    "date_filed": "2026-12-14",
-    "docket_number": "Docket No. CR-028296-25BX",
-    "url": "https://www.courtlistener.com/opinion/11452751/people-v-manzanillo/",
     "snippet": "",
     "category": "AI"
   },
@@ -206,6 +336,26 @@
     "date_filed": "2026-12-09",
     "docket_number": "C.A. No. 2025-0729-LM",
     "url": "https://www.courtlistener.com/opinion/11426046/yingchun-xue-v-lcp-cptii-llc/",
+    "snippet": "",
+    "category": "Crypto"
+  },
+  {
+    "id": "11302893",
+    "name": "United States v. Margo Williams",
+    "court": "ca8",
+    "date_filed": "2026-12-07",
+    "docket_number": "25-2183",
+    "url": "https://www.courtlistener.com/opinion/11302893/united-states-v-margo-williams/",
+    "snippet": "",
+    "category": "Crypto"
+  },
+  {
+    "id": "11362019",
+    "name": "Celacare Technologies, Inc. v. Circle Internet Fin., LLC",
+    "court": "ca1",
+    "date_filed": "2026-12-07",
+    "docket_number": "25-1162",
+    "url": "https://www.courtlistener.com/opinion/11362019/celacare-technologies-inc-v-circle-internet-fin-llc/",
     "snippet": "",
     "category": "Crypto"
   },
@@ -250,6 +400,16 @@
     "category": "Web3"
   },
   {
+    "id": "11073712",
+    "name": "Ruben Vargas v. the State of Texas",
+    "court": "txctapp9",
+    "date_filed": "2026-11-25",
+    "docket_number": "09-25-00171-CR",
+    "url": "https://www.courtlistener.com/opinion/11073712/ruben-vargas-v-the-state-of-texas/",
+    "snippet": "",
+    "category": "Crypto"
+  },
+  {
     "id": "11072130",
     "name": "Application of the Pen-Trap Statute and the Wiretap Act to Unmanned Aircraft System Detection Technologies",
     "court": "olc",
@@ -258,6 +418,16 @@
     "url": "https://www.courtlistener.com/opinion/11072130/application-of-the-pen-trap-statute-and-the-wiretap-act-to-unmanned/",
     "snippet": "",
     "category": "AI"
+  },
+  {
+    "id": "11071039",
+    "name": "United States v. Approximately 942,462.845 Usdt",
+    "court": "dcd",
+    "date_filed": "2026-11-24",
+    "docket_number": "Civil Action No. 2025-0173",
+    "url": "https://www.courtlistener.com/opinion/11071039/united-states-v-approximately-942462845-usdt/",
+    "snippet": "",
+    "category": "Web3"
   },
   {
     "id": "11067771",
@@ -270,6 +440,16 @@
     "category": "AI"
   },
   {
+    "id": "11065543",
+    "name": "Garrett v. Coinbase, Inc.",
+    "court": "nysupctnewyork",
+    "date_filed": "2026-11-13",
+    "docket_number": "Index No. 156455/2025",
+    "url": "https://www.courtlistener.com/opinion/11065543/garrett-v-coinbase-inc/",
+    "snippet": "",
+    "category": "Crypto"
+  },
+  {
     "id": "11060400",
     "name": "Minnie Sarwal v. Nephrosant, Inc.",
     "court": "delch",
@@ -278,6 +458,26 @@
     "url": "https://www.courtlistener.com/opinion/11060400/minnie-sarwal-v-nephrosant-inc/",
     "snippet": "",
     "category": "AI"
+  },
+  {
+    "id": "11054115",
+    "name": "Wolcott Family Living Trust v. CASL, LLC",
+    "court": "orctapp",
+    "date_filed": "2026-11-04",
+    "docket_number": "A183856",
+    "url": "https://www.courtlistener.com/opinion/11054115/wolcott-family-living-trust-v-casl-llc/",
+    "snippet": "",
+    "category": "Crypto"
+  },
+  {
+    "id": "11057898",
+    "name": "Kaplan v. Circle Internet Group Inc.",
+    "court": "nysupctnewyork",
+    "date_filed": "2026-11-02",
+    "docket_number": "Index No. 650459/2026",
+    "url": "https://www.courtlistener.com/opinion/11057898/kaplan-v-circle-internet-group-inc/",
+    "snippet": "",
+    "category": "Crypto"
   },
   {
     "id": "11216548",
@@ -310,6 +510,16 @@
     "category": "AI"
   },
   {
+    "id": "11046073",
+    "name": "Leos v. MUFG",
+    "court": "ca2",
+    "date_filed": "2026-10-27",
+    "docket_number": "25-2652",
+    "url": "https://www.courtlistener.com/opinion/11046073/leos-v-mufg/",
+    "snippet": "",
+    "category": "Web3"
+  },
+  {
     "id": "11045730",
     "name": "Johnny Tyson II v. Warren Inn Haltom City Ltd. D/B/A Acacia Apartments",
     "court": "txctapp2",
@@ -318,6 +528,16 @@
     "url": "https://www.courtlistener.com/opinion/11045730/johnny-tyson-ii-v-warren-inn-haltom-city-ltd-dba-acacia-apartments/",
     "snippet": "",
     "category": "AI"
+  },
+  {
+    "id": "11038364",
+    "name": "Max Glass v. RWA Company LLC",
+    "court": "delch",
+    "date_filed": "2026-10-19",
+    "docket_number": "C.A. No. 2026-0754-CCB",
+    "url": "https://www.courtlistener.com/opinion/11038364/max-glass-v-rwa-company-llc/",
+    "snippet": "",
+    "category": "Crypto"
   },
   {
     "id": "11024168",
@@ -420,6 +640,16 @@
     "category": "AI"
   },
   {
+    "id": "10948765",
+    "name": "Perimetral Oriental De Bogota, S.A.S. v. Agencia Nacional De Infraestructura",
+    "court": "dcd",
+    "date_filed": "2026-08-14",
+    "docket_number": "Civil Action No. 2025-1099",
+    "url": "https://www.courtlistener.com/opinion/10948765/perimetral-oriental-de-bogota-sas-v-agencia-nacional-de/",
+    "snippet": "",
+    "category": "Web3"
+  },
+  {
     "id": "10932334",
     "name": "David Namdar v. Immutable Holdings Inc.",
     "court": "delch",
@@ -466,6 +696,16 @@
     "date_filed": "2026-03-25",
     "docket_number": "22-13728",
     "url": "https://www.courtlistener.com/opinion/10814875/terry-joyner-v-city-of-atlanta/",
+    "snippet": "",
+    "category": "Web3"
+  },
+  {
+    "id": "10786021",
+    "name": "Hash Asset Management Ltd. v. DMA Labs, Inc., Ichi Foundation, Nick Poore, Bryan Gross",
+    "court": "delch",
+    "date_filed": "2026-02-09",
+    "docket_number": "C.A. No. 2025-0374-BWD",
+    "url": "https://www.courtlistener.com/opinion/10786021/hash-asset-management-ltd-v-dma-labs-inc-ichi-foundation-nick-poore/",
     "snippet": "",
     "category": "Web3"
   },
