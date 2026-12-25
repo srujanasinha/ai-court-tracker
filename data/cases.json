@@ -1,5 +1,15 @@
 [
   {
+    "id": "11456120",
+    "name": "Bring Back the Kern v. City of Bakersfield",
+    "court": "cal",
+    "date_filed": "2026-12-24",
+    "docket_number": "S290840",
+    "url": "https://www.courtlistener.com/opinion/11456120/bring-back-the-kern-v-city-of-bakersfield/",
+    "snippet": "",
+    "category": "AI"
+  },
+  {
     "id": "11454581",
     "name": "O.R. v. State of California",
     "court": "calctapp1d",
@@ -146,16 +156,6 @@
     "date_filed": "2026-12-20",
     "docket_number": "2024-1043",
     "url": "https://www.courtlistener.com/opinion/11452257/state-v-singh/",
-    "snippet": "",
-    "category": "AI"
-  },
-  {
-    "id": "11451441",
-    "name": "Moe v. Wilson",
-    "court": "ohio",
-    "date_filed": "2026-12-19",
-    "docket_number": "2025-0472",
-    "url": "https://www.courtlistener.com/opinion/11451441/moe-v-wilson/",
     "snippet": "",
     "category": "AI"
   },
