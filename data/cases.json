@@ -1,5 +1,25 @@
 [
   {
+    "id": "11456473",
+    "name": "Easton v. Commissioner of Correction",
+    "court": "connappct",
+    "date_filed": "2026-12-29",
+    "docket_number": "AC48575",
+    "url": "https://www.courtlistener.com/opinion/11456473/easton-v-commissioner-of-correction/",
+    "snippet": "",
+    "category": "AI"
+  },
+  {
+    "id": "11456518",
+    "name": "Robert Garfield v. William Wang",
+    "court": "delch",
+    "date_filed": "2026-12-28",
+    "docket_number": "2025-0314-KHL",
+    "url": "https://www.courtlistener.com/opinion/11456518/robert-garfield-v-william-wang/",
+    "snippet": "",
+    "category": "Web3"
+  },
+  {
     "id": "11456120",
     "name": "Bring Back the Kern v. City of Bakersfield",
     "court": "cal",
@@ -190,16 +210,6 @@
     "category": "AI"
   },
   {
-    "id": "11450303",
-    "name": "Tunstall v. the Solomon Law Group, P. A.",
-    "court": "fladistctapp",
-    "date_filed": "2026-12-18",
-    "docket_number": "2D2026-0678",
-    "url": "https://www.courtlistener.com/opinion/11450303/tunstall-v-the-solomon-law-group-p-a/",
-    "snippet": "",
-    "category": "AI"
-  },
-  {
     "id": "11450849",
     "name": "STATE EX REL. JACKSON v. TIKTOK INC.",
     "court": "nc",
@@ -298,16 +308,6 @@
     "url": "https://www.courtlistener.com/opinion/11437809/in-re-roblox-corporation-derivative-litigation/",
     "snippet": "",
     "category": "Crypto"
-  },
-  {
-    "id": "11435549",
-    "name": "Benjamin Carlson v. Jacob Rodriguez and Oligo Incorporated",
-    "court": "delch",
-    "date_filed": "2026-12-15",
-    "docket_number": "C.A. No. 2025-1374-BWD",
-    "url": "https://www.courtlistener.com/opinion/11435549/benjamin-carlson-v-jacob-rodriguez-and-oligo-incorporated/",
-    "snippet": "",
-    "category": "Web3"
   },
   {
     "id": "11435053",
@@ -466,16 +466,6 @@
     "date_filed": "2026-11-04",
     "docket_number": "A183856",
     "url": "https://www.courtlistener.com/opinion/11054115/wolcott-family-living-trust-v-casl-llc/",
-    "snippet": "",
-    "category": "Crypto"
-  },
-  {
-    "id": "11057898",
-    "name": "Kaplan v. Circle Internet Group Inc.",
-    "court": "nysupctnewyork",
-    "date_filed": "2026-11-02",
-    "docket_number": "Index No. 650459/2026",
-    "url": "https://www.courtlistener.com/opinion/11057898/kaplan-v-circle-internet-group-inc/",
     "snippet": "",
     "category": "Crypto"
   },
