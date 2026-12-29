@@ -10,6 +10,16 @@
     "category": "AI"
   },
   {
+    "id": "11456647",
+    "name": "Eric Sanchez v. Quickserve AI, Inc.",
+    "court": "delch",
+    "date_filed": "2026-12-28",
+    "docket_number": "C.A. No. 2026-0799-LM",
+    "url": "https://www.courtlistener.com/opinion/11456647/eric-sanchez-v-quickserve-ai-inc/",
+    "snippet": "",
+    "category": "AI"
+  },
+  {
     "id": "11456518",
     "name": "Robert Garfield v. William Wang",
     "court": "delch",
@@ -36,6 +46,16 @@
     "date_filed": "2026-12-23",
     "docket_number": "A172191",
     "url": "https://www.courtlistener.com/opinion/11454581/or-v-state-of-california/",
+    "snippet": "",
+    "category": "AI"
+  },
+  {
+    "id": "11456548",
+    "name": "Itc Defense Corp. v. United States",
+    "court": "uscfc",
+    "date_filed": "2026-12-23",
+    "docket_number": "26-1267",
+    "url": "https://www.courtlistener.com/opinion/11456548/itc-defense-corp-v-united-states/",
     "snippet": "",
     "category": "AI"
   },
@@ -180,26 +200,6 @@
     "category": "AI"
   },
   {
-    "id": "11454150",
-    "name": "Porchia , Jr. (Larry) v. State",
-    "court": "nev",
-    "date_filed": "2026-12-18",
-    "docket_number": "89768",
-    "url": "https://www.courtlistener.com/opinion/11454150/porchia-jr-larry-v-state/",
-    "snippet": "",
-    "category": "AI"
-  },
-  {
-    "id": "11451221",
-    "name": "Investview, Inc. v. UIU Holdings LLC",
-    "court": "delsuperct",
-    "date_filed": "2026-12-18",
-    "docket_number": "N26C-01-448 KMM CCLD",
-    "url": "https://www.courtlistener.com/opinion/11451221/investview-inc-v-uiu-holdings-llc/",
-    "snippet": "",
-    "category": "AI"
-  },
-  {
     "id": "11451253",
     "name": "Freestyle World, Inc. v. United States",
     "court": "cit",
@@ -218,6 +218,16 @@
     "url": "https://www.courtlistener.com/opinion/11450849/state-ex-rel-jackson-v-tiktok-inc/",
     "snippet": "",
     "category": "Web3"
+  },
+  {
+    "id": "11451221",
+    "name": "Investview, Inc. v. UIU Holdings LLC",
+    "court": "delsuperct",
+    "date_filed": "2026-12-18",
+    "docket_number": "N26C-01-448 KMM CCLD",
+    "url": "https://www.courtlistener.com/opinion/11451221/investview-inc-v-uiu-holdings-llc/",
+    "snippet": "",
+    "category": "Crypto"
   },
   {
     "id": "11451301",
@@ -466,6 +476,16 @@
     "date_filed": "2026-11-04",
     "docket_number": "A183856",
     "url": "https://www.courtlistener.com/opinion/11054115/wolcott-family-living-trust-v-casl-llc/",
+    "snippet": "",
+    "category": "Crypto"
+  },
+  {
+    "id": "11057898",
+    "name": "Kaplan v. Circle Internet Group Inc.",
+    "court": "nysupctnewyork",
+    "date_filed": "2026-11-02",
+    "docket_number": "Index No. 650459/2026",
+    "url": "https://www.courtlistener.com/opinion/11057898/kaplan-v-circle-internet-group-inc/",
     "snippet": "",
     "category": "Crypto"
   },
