@@ -1,5 +1,35 @@
 [
   {
+    "id": "11457520",
+    "name": "Neil Luthra and Vann Avedisian v. HIR Holdings, LP",
+    "court": "delch",
+    "date_filed": "2026-12-29",
+    "docket_number": "C.A. No. 2025-1122-LM",
+    "url": "https://www.courtlistener.com/opinion/11457520/neil-luthra-and-vann-avedisian-v-hir-holdings-lp/",
+    "snippet": "",
+    "category": "AI"
+  },
+  {
+    "id": "11457395",
+    "name": "Neil Luthra and Vann Avedisian v. HIR Holdings, LP",
+    "court": "delch",
+    "date_filed": "2026-12-29",
+    "docket_number": "C.A. No. 2025-1122-LM",
+    "url": "https://www.courtlistener.com/opinion/11457395/neil-luthra-and-vann-avedisian-v-hir-holdings-lp/",
+    "snippet": "",
+    "category": "AI"
+  },
+  {
+    "id": "11457087",
+    "name": "Zachary Howard Hartley v. State of Indiana",
+    "court": "indctapp",
+    "date_filed": "2026-12-29",
+    "docket_number": "26A-CR-00798",
+    "url": "https://www.courtlistener.com/opinion/11457087/zachary-howard-hartley-v-state-of-indiana/",
+    "snippet": "",
+    "category": "AI"
+  },
+  {
     "id": "11456473",
     "name": "Easton v. Commissioner of Correction",
     "court": "connappct",
@@ -70,12 +100,12 @@
     "category": "AI"
   },
   {
-    "id": "11454303",
-    "name": "State v. Parks",
+    "id": "11457454",
+    "name": "Morgan v. Keenan",
     "court": "ohioctapp",
     "date_filed": "2026-12-23",
-    "docket_number": "C-250693",
-    "url": "https://www.courtlistener.com/opinion/11454303/state-v-parks/",
+    "docket_number": "26 MA 0075",
+    "url": "https://www.courtlistener.com/opinion/11457454/morgan-v-keenan/",
     "snippet": "",
     "category": "AI"
   },
@@ -106,16 +136,6 @@
     "date_filed": "2026-12-22",
     "docket_number": "SCT-Crim-2023-0002",
     "url": "https://www.courtlistener.com/opinion/11452944/shekil-berthier-v-people-of-the-virgin-islands/",
-    "snippet": "",
-    "category": "AI"
-  },
-  {
-    "id": "11454594",
-    "name": "State v. Wymer",
-    "court": "ohioctapp",
-    "date_filed": "2026-12-22",
-    "docket_number": "OT-26-011",
-    "url": "https://www.courtlistener.com/opinion/11454594/state-v-wymer/",
     "snippet": "",
     "category": "AI"
   },
@@ -197,17 +217,7 @@
     "docket_number": "2024-1043",
     "url": "https://www.courtlistener.com/opinion/11452257/state-v-singh/",
     "snippet": "",
-    "category": "AI"
-  },
-  {
-    "id": "11451253",
-    "name": "Freestyle World, Inc. v. United States",
-    "court": "cit",
-    "date_filed": "2026-12-18",
-    "docket_number": "26-01088",
-    "url": "https://www.courtlistener.com/opinion/11451253/freestyle-world-inc-v-united-states/",
-    "snippet": "",
-    "category": "AI"
+    "category": "Web3"
   },
   {
     "id": "11450849",
