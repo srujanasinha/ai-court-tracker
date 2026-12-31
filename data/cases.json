@@ -1,5 +1,45 @@
 [
   {
+    "id": "11458384",
+    "name": "YuppTV, Inc. v. Lyca Media Ltd.",
+    "court": "delsuperct",
+    "date_filed": "2026-12-30",
+    "docket_number": "N25C-12-128 KMM CCLD",
+    "url": "https://www.courtlistener.com/opinion/11458384/yupptv-inc-v-lyca-media-ltd/",
+    "snippet": "",
+    "category": "AI"
+  },
+  {
+    "id": "11457986",
+    "name": "William Frank v. Racine Society for Christian Instruction",
+    "court": "wisctapp",
+    "date_filed": "2026-12-30",
+    "docket_number": "2025AP002141",
+    "url": "https://www.courtlistener.com/opinion/11457986/william-frank-v-racine-society-for-christian-instruction/",
+    "snippet": "",
+    "category": "AI"
+  },
+  {
+    "id": "11458615",
+    "name": "United States v. Jameel Hickson",
+    "court": "ca3",
+    "date_filed": "2026-12-30",
+    "docket_number": "21-1685",
+    "url": "https://www.courtlistener.com/opinion/11458615/united-states-v-jameel-hickson/",
+    "snippet": "",
+    "category": "Crypto"
+  },
+  {
+    "id": "11458421",
+    "name": "Ortega v. Off of the Com of the Curcy",
+    "court": "ca5",
+    "date_filed": "2026-12-30",
+    "docket_number": "23-60617",
+    "url": "https://www.courtlistener.com/opinion/11458421/ortega-v-off-of-the-com-of-the-curcy/",
+    "snippet": "",
+    "category": "Crypto"
+  },
+  {
     "id": "11457520",
     "name": "Neil Luthra and Vann Avedisian v. HIR Holdings, LP",
     "court": "delch",
@@ -90,16 +130,6 @@
     "category": "AI"
   },
   {
-    "id": "11454776",
-    "name": "Richard D. Paisner v. NVIDIA Corporation",
-    "court": "delch",
-    "date_filed": "2026-12-23",
-    "docket_number": "C.A. No. 2026-0063-DG",
-    "url": "https://www.courtlistener.com/opinion/11454776/richard-d-paisner-v-nvidia-corporation/",
-    "snippet": "",
-    "category": "AI"
-  },
-  {
     "id": "11457454",
     "name": "Morgan v. Keenan",
     "court": "ohioctapp",
@@ -166,16 +196,6 @@
     "date_filed": "2026-12-21",
     "docket_number": "2023-1286",
     "url": "https://www.courtlistener.com/opinion/11452280/in-re-application-of-kingwood-solar-i-llc/",
-    "snippet": "",
-    "category": "AI"
-  },
-  {
-    "id": "11452293",
-    "name": "Mathieu v. Commonwealth",
-    "court": "mass",
-    "date_filed": "2026-12-21",
-    "docket_number": "SJC 13884",
-    "url": "https://www.courtlistener.com/opinion/11452293/mathieu-v-commonwealth/",
     "snippet": "",
     "category": "AI"
   },
@@ -346,16 +366,6 @@
     "date_filed": "2026-12-14",
     "docket_number": "A175220",
     "url": "https://www.courtlistener.com/opinion/11435046/doe-v-discord-inc/",
-    "snippet": "",
-    "category": "Crypto"
-  },
-  {
-    "id": "11426046",
-    "name": "Yingchun Xue v. LCP CPTII LLC",
-    "court": "delch",
-    "date_filed": "2026-12-09",
-    "docket_number": "C.A. No. 2025-0729-LM",
-    "url": "https://www.courtlistener.com/opinion/11426046/yingchun-xue-v-lcp-cptii-llc/",
     "snippet": "",
     "category": "Crypto"
   },
