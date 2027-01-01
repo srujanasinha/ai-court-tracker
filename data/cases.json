@@ -1,5 +1,45 @@
 [
   {
+    "id": "11459119",
+    "name": "State v. Clift",
+    "court": "kan",
+    "date_filed": "2026-12-31",
+    "docket_number": "128226",
+    "url": "https://www.courtlistener.com/opinion/11459119/state-v-clift/",
+    "snippet": "",
+    "category": "AI"
+  },
+  {
+    "id": "11459533",
+    "name": "Lisa Kenevan v. TikTok LLC",
+    "court": "delsuperct",
+    "date_filed": "2026-12-31",
+    "docket_number": "N25C-02-073 PAW",
+    "url": "https://www.courtlistener.com/opinion/11459533/lisa-kenevan-v-tiktok-llc/",
+    "snippet": "",
+    "category": "AI"
+  },
+  {
+    "id": "11459428",
+    "name": "WARE v. STATE OF OKLAHOMA",
+    "court": "oklacrimapp",
+    "date_filed": "2026-12-31",
+    "docket_number": "D-2022-465",
+    "url": "https://www.courtlistener.com/opinion/11459428/ware-v-state-of-oklahoma/",
+    "snippet": "",
+    "category": "Crypto"
+  },
+  {
+    "id": "11459570",
+    "name": "State of Alaska v. Tyrin Malik Gillis",
+    "court": "alaska",
+    "date_filed": "2026-12-31",
+    "docket_number": "S-18967",
+    "url": "https://www.courtlistener.com/opinion/11459570/state-of-alaska-v-tyrin-malik-gillis/",
+    "snippet": "",
+    "category": "Crypto"
+  },
+  {
     "id": "11458384",
     "name": "YuppTV, Inc. v. Lyca Media Ltd.",
     "court": "delsuperct",
@@ -18,6 +58,16 @@
     "url": "https://www.courtlistener.com/opinion/11457986/william-frank-v-racine-society-for-christian-instruction/",
     "snippet": "",
     "category": "AI"
+  },
+  {
+    "id": "11459139",
+    "name": "State v. Kennedy",
+    "court": "ohioctapp",
+    "date_filed": "2026-12-30",
+    "docket_number": "26 MA 0024",
+    "url": "https://www.courtlistener.com/opinion/11459139/state-v-kennedy/",
+    "snippet": "",
+    "category": "Crypto"
   },
   {
     "id": "11458615",
@@ -140,16 +190,6 @@
     "category": "AI"
   },
   {
-    "id": "11454007",
-    "name": "State ex rel. Wilson v. Cent. Tobacco & Stuff, Inc.",
-    "court": "ohio",
-    "date_filed": "2026-12-23",
-    "docket_number": "2025-1510",
-    "url": "https://www.courtlistener.com/opinion/11454007/state-ex-rel-wilson-v-cent-tobacco-stuff-inc/",
-    "snippet": "",
-    "category": "AI"
-  },
-  {
     "id": "11454526",
     "name": "Association for Education Finance and Policy, Inc. v. McMahon",
     "court": "dcd",
@@ -186,16 +226,6 @@
     "date_filed": "2026-12-21",
     "docket_number": "4-25-1178",
     "url": "https://www.courtlistener.com/opinion/11452617/people-v-banuelos/",
-    "snippet": "",
-    "category": "AI"
-  },
-  {
-    "id": "11452280",
-    "name": "In re Application of Kingwood Solar I, L.L.C.",
-    "court": "ohio",
-    "date_filed": "2026-12-21",
-    "docket_number": "2023-1286",
-    "url": "https://www.courtlistener.com/opinion/11452280/in-re-application-of-kingwood-solar-i-llc/",
     "snippet": "",
     "category": "AI"
   },
@@ -296,16 +326,6 @@
     "date_filed": "2026-12-18",
     "docket_number": "CR-2025-0982",
     "url": "https://www.courtlistener.com/opinion/11450503/gilbert-porterfield-self-sr-v-state-of-alabama/",
-    "snippet": "",
-    "category": "Crypto"
-  },
-  {
-    "id": "11451334",
-    "name": "Marriage of Vembu & Srinivasan",
-    "court": "calctapp1d",
-    "date_filed": "2026-12-18",
-    "docket_number": "A172329",
-    "url": "https://www.courtlistener.com/opinion/11451334/marriage-of-vembu-srinivasan/",
     "snippet": "",
     "category": "Crypto"
   },
@@ -706,16 +726,6 @@
     "date_filed": "2026-06-18",
     "docket_number": "25-3371",
     "url": "https://www.courtlistener.com/opinion/10877276/netchoice-llc-v-david-yost/",
-    "snippet": "",
-    "category": "AI"
-  },
-  {
-    "id": "10872108",
-    "name": "State ex rel. Yost v. Google, L.L.C.",
-    "court": "ohioctapp",
-    "date_filed": "2026-06-08",
-    "docket_number": "25 CAE 08 0070",
-    "url": "https://www.courtlistener.com/opinion/10872108/state-ex-rel-yost-v-google-llc/",
     "snippet": "",
     "category": "AI"
   },
